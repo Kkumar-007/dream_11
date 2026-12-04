@@ -1,6 +1,6 @@
 # Raw data and generated outputs (regenerate with `python -m dream11`)
-data/
-outputs/
+/data/
+/outputs/
 *.zip
 
 # Python

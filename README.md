@@ -1,6 +1,9 @@
 # IPL Fantasy Cricket Analytics
 
-[![tests](https://github.com/Kkumar-007/dream_11/actions/workflows/tests.yml/badge.svg)](https://github.com/Kkumar-007/dream_11/actions/workflows/tests.yml)
+[![tests](https://github.com/Kkumar-007/ipl-fantasy-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/Kkumar-007/ipl-fantasy-analytics/actions/workflows/tests.yml)
+[![Open the dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ipl-fantasy-analytics.streamlit.app)
+
+**Live dashboard: [ipl-fantasy-analytics.streamlit.app](https://ipl-fantasy-analytics.streamlit.app)**. Model results, a career leaderboard, a player explorer and team records, all from the full 2008–2026 run.
 
 Turn ball-by-ball IPL data from [Cricsheet](https://cricsheet.org) into:
 
@@ -20,8 +23,8 @@ Cricsheet JSON ──► per-player, per-match stats ──► fantasy points �
 ## Quick start
 
 ```bash
-git clone https://github.com/Kkumar-007/dream_11.git
-cd dream_11
+git clone https://github.com/Kkumar-007/ipl-fantasy-analytics.git
+cd ipl-fantasy-analytics
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
@@ -101,6 +104,24 @@ Holding out three seasons instead of one (`--test-seasons 3`) gives the same ord
 
 **What this says.** A player's long-run average carries almost all of the signal in these features; the model adds a small, real improvement in error but no reliable improvement in *ranking* players, which is what team selection needs. Recent form is a worse guide than the career average: over five matches, T20 fantasy scores are mostly noise. A rank correlation of about 0.2 also means that most of the variation in a match is not predictable from a player's own history. Batting position, the opposition's attack and venue conditions are the obvious next inputs.
 
+## Dashboard
+
+The live dashboard is a Streamlit app in [`app/streamlit_app.py`](app/streamlit_app.py). It reads small, display-ready tables from `app/data/`, so it starts quickly and never re-runs the pipeline.
+
+Run it locally:
+
+```bash
+pip install -r app/requirements.txt
+streamlit run app/streamlit_app.py
+```
+
+After a new pipeline run, refresh its data and commit `app/data/`; the hosted app redeploys on push:
+
+```bash
+python -m dream11 --data-dir data/ipl_json --out outputs
+python -m dream11.app_data --out outputs --dest app/data
+```
+
 ## How it works
 
 ### 1. Extraction ([`dream11/extract.py`](dream11/extract.py))
@@ -166,7 +187,9 @@ dream11/
 ├── scoring.py      configurable points rules, per-match scoring, career aggregation
 ├── model.py        leak-free features, time-based split, model + baselines
 ├── plots.py        figures and leaderboards
+├── app_data.py     exports the tables the dashboard reads
 └── __main__.py     command-line interface
+app/                Streamlit dashboard (streamlit_app.py) and its data
 tests/              unit tests on a hand-built match + an end-to-end run on synthetic data
 notebooks/          the original exploratory notebook (archived; see the note at its top)
 ```
