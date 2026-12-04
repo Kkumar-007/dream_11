@@ -1,0 +1,1734 @@
+match_id,date,player,team,total_points,pred_model,pred_career_mean,pred_last5_mean
+1527674,2026-03-28,Abhishek Sharma,Sunrisers Hyderabad,17,63.31,56.96,90.6
+1527674,2026-03-28,Aniket Verma,Sunrisers Hyderabad,93,37.15,38.71,25.6
+1527674,2026-03-28,B Kumar,Royal Challengers Bengaluru,43,51.4,53.87,44.4
+1527674,2026-03-28,D Padikkal,Royal Challengers Bengaluru,159,48.36,50.08,68.4
+1527674,2026-03-28,E Malinga,Sunrisers Hyderabad,1,54.36,76.57,76.6
+1527674,2026-03-28,H Klaasen,Sunrisers Hyderabad,71,64.39,65.27,82.2
+1527674,2026-03-28,HV Patel,Sunrisers Hyderabad,-1,51.18,58.18,30.0
+1527674,2026-03-28,Harsh Dubey,Sunrisers Hyderabad,45,51.94,65.33,65.33
+1527674,2026-03-28,Ishan Kishan,Sunrisers Hyderabad,164,53.29,54.81,77.0
+1527674,2026-03-28,JD Unadkat,Sunrisers Hyderabad,52,52.19,46.79,81.4
+1527674,2026-03-28,JM Sharma,Royal Challengers Bengaluru,10,50.41,46.6,69.6
+1527674,2026-03-28,KH Pandya,Royal Challengers Bengaluru,-1,51.58,55.3,45.8
+1527674,2026-03-28,Nithish Kumar Reddy,Sunrisers Hyderabad,10,43.66,43.86,43.2
+1527674,2026-03-28,PD Salt,Royal Challengers Bengaluru,48,61.4,73.35,84.8
+1527674,2026-03-28,R Shepherd,Royal Challengers Bengaluru,97,46.28,45.72,72.4
+1527674,2026-03-28,RM Patidar,Royal Challengers Bengaluru,71,51.87,54.12,31.2
+1527674,2026-03-28,Suyash Sharma,Royal Challengers Bengaluru,40,43.33,34.96,36.4
+1527674,2026-03-28,TH David,Royal Challengers Bengaluru,34,42.88,40.64,24.6
+1527674,2026-03-28,TM Head,Sunrisers Hyderabad,23,61.38,64.5,55.6
+1527674,2026-03-28,V Kohli,Royal Challengers Bengaluru,145,68.11,64.2,84.0
+1527675,2026-03-29,A Raghuvanshi,Kolkata Knight Riders,105,46.36,43.68,38.2
+1527675,2026-03-29,AM Rahane,Kolkata Knight Riders,125,51.69,50.22,49.0
+1527675,2026-03-29,AS Roy,Kolkata Knight Riders,25,40.92,32.55,16.2
+1527675,2026-03-29,C Green,Kolkata Knight Riders,38,69.57,73.07,92.8
+1527675,2026-03-29,CV Varun,Kolkata Knight Riders,5,52.36,56.12,62.2
+1527675,2026-03-29,HH Pandya,Mumbai Indians,77,54.49,59.98,38.4
+1527675,2026-03-29,JJ Bumrah,Mumbai Indians,8,59.34,59.93,71.4
+1527675,2026-03-29,Kartik Tyagi,Kolkata Knight Riders,41,41.42,34.6,16.6
+1527675,2026-03-29,M Markande,Mumbai Indians,5,47.1,46.54,43.6
+1527675,2026-03-29,Naman Dhir,Mumbai Indians,13,44.28,42.57,41.6
+1527675,2026-03-29,RD Rickelton,Mumbai Indians,167,63.3,70.43,81.0
+1527675,2026-03-29,RG Sharma,Mumbai Indians,160,57.64,55.2,49.4
+1527675,2026-03-29,RK Singh,Kolkata Knight Riders,69,43.86,43.02,41.0
+1527675,2026-03-29,Ramandeep Singh,Kolkata Knight Riders,8,33.46,27.2,16.8
+1527675,2026-03-29,SA Yadav,Mumbai Indians,32,70.93,54.96,97.2
+1527675,2026-03-29,SE Rutherford,Mumbai Indians,12,44.28,38.91,39.6
+1527675,2026-03-29,SN Thakur,Mumbai Indians,105,48.58,50.35,40.2
+1527675,2026-03-29,SP Narine,Kolkata Knight Riders,38,70.03,70.35,92.4
+1527675,2026-03-29,TA Boult,Mumbai Indians,11,53.55,57.98,50.6
+1527675,2026-03-29,Tilak Varma,Mumbai Indians,58,52.21,58.8,40.4
+1527675,2026-03-29,VG Arora,Kolkata Knight Riders,36,48.87,49.0,63.8
+1527676,2026-03-30,A Kamboj,Chennai Super Kings,89,47.97,47.45,46.8
+1527676,2026-03-30,A Mhatre,Chennai Super Kings,2,60.65,77.71,77.6
+1527676,2026-03-30,Dhruv Jurel,Rajasthan Royals,60,43.79,38.34,44.2
+1527676,2026-03-30,J Overton,Chennai Super Kings,72,45.95,10.33,10.33
+1527676,2026-03-30,JC Archer,Rajasthan Royals,95,57.34,63.81,50.4
+1527676,2026-03-30,KK Ahmed,Chennai Super Kings,18,50.47,53.61,31.6
+1527676,2026-03-30,MJ Henry,Chennai Super Kings,9,42.55,17.5,13.6
+1527676,2026-03-30,MW Short,Chennai Super Kings,6,48.39,47.0,55.4
+1527676,2026-03-30,N Burger,Rajasthan Royals,88,52.17,62.4,62.4
+1527676,2026-03-30,Noor Ahmad,Chennai Super Kings,5,52.86,57.54,81.8
+1527676,2026-03-30,R Parag,Rajasthan Royals,28,59.12,45.45,89.0
+1527676,2026-03-30,RA Jadeja,Rajasthan Royals,85,63.92,57.53,86.8
+1527676,2026-03-30,RD Gaikwad,Chennai Super Kings,10,63.06,70.03,53.6
+1527676,2026-03-30,Ravi Bishnoi,Rajasthan Royals,62,47.03,46.14,33.8
+1527676,2026-03-30,S Dube,Chennai Super Kings,16,49.47,50.61,44.4
+1527676,2026-03-30,SN Khan,Chennai Super Kings,45,34.65,25.82,26.2
+1527676,2026-03-30,SO Hetmyer,Rajasthan Royals,10,39.19,39.6,27.6
+1527676,2026-03-30,SV Samson,Chennai Super Kings,14,54.04,57.0,64.8
+1527676,2026-03-30,Sandeep Sharma,Rajasthan Royals,37,48.58,51.4,33.8
+1527676,2026-03-30,V Suryavanshi,Rajasthan Royals,116,61.13,78.57,88.8
+1527676,2026-03-30,YBK Jaiswal,Rajasthan Royals,72,66.31,69.82,90.6
+1527677,2026-03-31,Arshdeep Singh,Punjab Kings,27,48.58,51.37,48.4
+1527677,2026-03-31,B Sai Sudharsan,Gujarat Titans,25,71.7,84.42,99.8
+1527677,2026-03-31,GD Phillips,Gujarat Titans,45,34.21,28.62,28.2
+1527677,2026-03-31,JC Buttler,Gujarat Titans,78,66.44,71.24,59.2
+1527677,2026-03-31,K Rabada,Gujarat Titans,37,53.04,65.58,27.4
+1527677,2026-03-31,M Jansen,Punjab Kings,69,51.23,54.64,51.0
+1527677,2026-03-31,M Prasidh Krishna,Gujarat Titans,117,54.66,51.5,49.2
+1527677,2026-03-31,M Shahrukh Khan,Gujarat Titans,8,42.39,31.87,47.2
+1527677,2026-03-31,MP Stoinis,Punjab Kings,2,49.07,53.35,44.0
+1527677,2026-03-31,Mohammed Siraj,Gujarat Titans,10,49.06,51.0,27.8
+1527677,2026-03-31,N Wadhera,Punjab Kings,7,46.36,42.16,35.0
+1527677,2026-03-31,P Simran Singh,Punjab Kings,77,60.39,54.94,38.2
+1527677,2026-03-31,Priyansh Arya,Punjab Kings,17,57.95,67.17,55.4
+1527677,2026-03-31,R Tewatia,Gujarat Titans,19,33.46,37.06,17.0
+1527677,2026-03-31,Rashid Khan,Gujarat Titans,52,53.04,65.63,32.6
+1527677,2026-03-31,SS Iyer,Punjab Kings,46,55.25,56.23,75.0
+1527677,2026-03-31,Shashank Singh,Punjab Kings,8,44.48,41.1,33.4
+1527677,2026-03-31,Shubman Gill,Gujarat Titans,89,66.0,63.39,76.6
+1527677,2026-03-31,Vijaykumar Vyshak,Punjab Kings,106,46.83,45.19,35.4
+1527677,2026-03-31,Washington Sundar,Gujarat Titans,74,56.51,43.89,54.4
+1527677,2026-03-31,XC Bartlett,Punjab Kings,38,43.47,39.25,39.25
+1527677,2026-03-31,YS Chahal,Punjab Kings,75,50.47,55.34,25.8
+1527678,2026-04-01,A Badoni,Lucknow Super Giants,2,48.19,38.36,63.8
+1527678,2026-04-01,A Nortje,Lucknow Super Giants,9,50.47,58.1,34.0
+1527678,2026-04-01,AK Markram,Lucknow Super Giants,27,65.94,55.86,82.0
+1527678,2026-04-01,AR Patel,Delhi Capitals,53,60.81,61.81,69.0
+1527678,2026-04-01,Abdul Samad,Lucknow Super Giants,72,33.74,30.17,25.8
+1527678,2026-04-01,DA Miller,Delhi Capitals,12,38.97,46.21,23.2
+1527678,2026-04-01,KL Rahul,Delhi Capitals,10,64.36,71.4,68.0
+1527678,2026-04-01,Kuldeep Yadav,Delhi Capitals,88,47.92,48.79,27.2
+1527678,2026-04-01,L Ngidi,Delhi Capitals,115,59.03,75.0,70.0
+1527678,2026-04-01,MR Marsh,Lucknow Super Giants,69,67.8,73.36,113.8
+1527678,2026-04-01,Mohammed Shami,Lucknow Super Giants,49,50.9,53.21,29.4
+1527678,2026-04-01,Mohsin Khan,Lucknow Super Giants,73,48.37,51.21,29.8
+1527678,2026-04-01,Mukesh Kumar,Delhi Capitals,27,48.09,49.22,60.4
+1527678,2026-04-01,N Pooran,Lucknow Super Giants,16,59.22,56.9,65.0
+1527678,2026-04-01,N Rana,Delhi Capitals,33,51.38,52.92,45.2
+1527678,2026-04-01,Prince Yadav,Lucknow Super Giants,84,48.42,35.33,40.2
+1527678,2026-04-01,RR Pant,Lucknow Super Giants,23,56.93,63.37,67.8
+1527678,2026-04-01,Sameer Rizvi,Delhi Capitals,128,45.35,27.43,51.0
+1527678,2026-04-01,Shahbaz Ahmed,Lucknow Super Giants,23,44.4,36.84,53.6
+1527678,2026-04-01,T Natarajan,Delhi Capitals,106,45.87,47.5,18.8
+1527678,2026-04-01,T Stubbs,Delhi Capitals,81,49.79,50.94,37.6
+1527678,2026-04-01,V Nigam,Delhi Capitals,6,54.19,57.0,69.6
+1527679,2026-04-02,A Raghuvanshi,Kolkata Knight Riders,106,49.57,46.35,58.4
+1527679,2026-04-02,AM Rahane,Kolkata Knight Riders,20,53.75,50.6,73.2
+1527679,2026-04-02,AS Roy,Kolkata Knight Riders,36,41.87,31.92,19.0
+1527679,2026-04-02,Abhishek Sharma,Sunrisers Hyderabad,103,59.75,56.45,63.6
+1527679,2026-04-02,Aniket Verma,Sunrisers Hyderabad,13,44.28,42.33,41.2
+1527679,2026-04-02,B Muzarabani,Kolkata Knight Riders,137,47.42,6.0,6.0
+1527679,2026-04-02,C Green,Kolkata Knight Riders,14,63.78,71.9,90.8
+1527679,2026-04-02,CV Varun,Kolkata Knight Riders,13,52.58,55.51,53.2
+1527679,2026-04-02,DA Payne,Sunrisers Hyderabad,-2,54.78,71.0,71.0
+1527679,2026-04-02,E Malinga,Sunrisers Hyderabad,98,52.09,67.12,69.2
+1527679,2026-04-02,FH Allen,Kolkata Knight Riders,64,54.67,87.0,87.0
+1527679,2026-04-02,H Klaasen,Sunrisers Hyderabad,88,62.44,65.38,86.2
+1527679,2026-04-02,Harsh Dubey,Sunrisers Hyderabad,62,51.18,60.25,60.25
+1527679,2026-04-02,Ishan Kishan,Sunrisers Hyderabad,38,56.51,55.72,106.4
+1527679,2026-04-02,JD Unadkat,Sunrisers Hyderabad,131,52.74,46.83,77.6
+1527679,2026-04-02,Kartik Tyagi,Kolkata Knight Riders,45,41.42,34.9,16.8
+1527679,2026-04-02,Nithish Kumar Reddy,Sunrisers Hyderabad,146,38.66,42.69,38.6
+1527679,2026-04-02,RK Singh,Kolkata Knight Riders,83,46.38,43.46,54.0
+1527679,2026-04-02,Ramandeep Singh,Kolkata Knight Riders,26,33.46,26.58,12.4
+1527679,2026-04-02,S Arora,Sunrisers Hyderabad,2,35.61,19.0,19.0
+1527679,2026-04-02,SP Narine,Kolkata Knight Riders,34,72.11,70.18,96.4
+1527679,2026-04-02,TM Head,Sunrisers Hyderabad,102,56.34,63.44,52.4
+1527679,2026-04-02,VG Arora,Kolkata Knight Riders,78,49.53,48.61,54.8
+1527680,2026-04-03,A Kamboj,Chennai Super Kings,69,49.25,50.92,64.0
+1527680,2026-04-03,A Mhatre,Chennai Super Kings,143,57.62,68.25,75.0
+1527680,2026-04-03,Arshdeep Singh,Punjab Kings,11,48.58,51.08,50.2
+1527680,2026-04-03,C Connolly,Punjab Kings,72,52.15,146.0,146.0
+1527680,2026-04-03,KK Ahmed,Chennai Super Kings,13,49.77,53.11,19.8
+1527680,2026-04-03,Kartik Sharma,Chennai Super Kings,5,36.52,28.0,28.0
+1527680,2026-04-03,M Jansen,Punjab Kings,51,52.38,55.03,53.6
+1527680,2026-04-03,MJ Henry,Chennai Super Kings,80,42.55,16.29,15.4
+1527680,2026-04-03,MP Stoinis,Punjab Kings,22,39.65,52.88,25.4
+1527680,2026-04-03,N Wadhera,Punjab Kings,36,44.75,41.24,31.6
+1527680,2026-04-03,Noor Ahmad,Chennai Super Kings,18,53.29,56.16,73.8
+1527680,2026-04-03,P Simran Singh,Punjab Kings,89,58.75,55.36,41.2
+1527680,2026-04-03,Priyansh Arya,Punjab Kings,89,55.27,64.53,54.4
+1527680,2026-04-03,RD Chahar,Chennai Super Kings,12,48.2,47.84,52.6
+1527680,2026-04-03,RD Gaikwad,Chennai Super Kings,50,60.8,69.19,31.4
+1527680,2026-04-03,S Dube,Chennai Super Kings,83,49.67,50.18,44.8
+1527680,2026-04-03,SN Khan,Chennai Super Kings,82,34.65,26.2,31.2
+1527680,2026-04-03,SS Iyer,Punjab Kings,102,59.14,56.16,64.0
+1527680,2026-04-03,SV Samson,Chennai Super Kings,15,53.45,56.76,46.2
+1527680,2026-04-03,Shashank Singh,Punjab Kings,26,44.48,40.33,30.4
+1527680,2026-04-03,Vijaykumar Vyshak,Punjab Kings,72,49.04,48.76,54.4
+1527680,2026-04-03,XC Bartlett,Punjab Kings,37,44.09,39.0,39.0
+1527680,2026-04-03,YS Chahal,Punjab Kings,48,50.47,55.45,33.8
+1527681,2026-04-04,AR Patel,Delhi Capitals,54,63.48,61.76,57.2
+1527681,2026-04-04,C Bosch,Mumbai Indians,53,52.14,57.0,57.0
+1527681,2026-04-04,DA Miller,Delhi Capitals,41,34.42,45.96,24.8
+1527681,2026-04-04,DL Chahar,Mumbai Indians,46,47.03,47.38,35.6
+1527681,2026-04-04,JJ Bumrah,Mumbai Indians,33,54.96,59.58,52.8
+1527681,2026-04-04,KL Rahul,Delhi Capitals,5,62.28,70.98,66.4
+1527681,2026-04-04,Kuldeep Yadav,Delhi Capitals,6,48.3,49.18,44.0
+1527681,2026-04-04,L Ngidi,Delhi Capitals,50,59.8,77.35,66.8
+1527681,2026-04-04,M Markande,Mumbai Indians,13,44.25,45.45,37.4
+1527681,2026-04-04,MJ Santner,Mumbai Indians,70,47.47,47.35,59.6
+1527681,2026-04-04,Mukesh Kumar,Delhi Capitals,90,48.09,48.55,30.8
+1527681,2026-04-04,N Rana,Delhi Capitals,10,50.73,52.75,30.8
+1527681,2026-04-04,Naman Dhir,Mumbai Indians,52,42.01,41.33,40.0
+1527681,2026-04-04,P Nissanka,Delhi Capitals,84,35.61,5.0,5.0
+1527681,2026-04-04,RD Rickelton,Mumbai Indians,29,70.98,76.87,89.6
+1527681,2026-04-04,RG Sharma,Mumbai Indians,71,65.08,55.58,78.4
+1527681,2026-04-04,SA Yadav,Mumbai Indians,89,70.59,54.82,90.6
+1527681,2026-04-04,SE Rutherford,Mumbai Indians,13,42.18,37.79,29.6
+1527681,2026-04-04,SN Thakur,Mumbai Indians,1,49.24,50.87,43.4
+1527681,2026-04-04,Sameer Rizvi,Delhi Capitals,182,49.41,34.13,69.4
+1527681,2026-04-04,T Natarajan,Delhi Capitals,38,46.49,48.4,29.4
+1527681,2026-04-04,T Stubbs,Delhi Capitals,15,50.87,51.82,40.8
+1527681,2026-04-04,Tilak Varma,Mumbai Indians,10,53.17,58.78,49.8
+1527681,2026-04-04,V Nigam,Delhi Capitals,41,51.61,53.6,37.8
+1527682,2026-04-04,Ashok Sharma,Gujarat Titans,44,47.47,48.0,48.0
+1527682,2026-04-04,B Sai Sudharsan,Gujarat Titans,143,70.78,82.98,99.0
+1527682,2026-04-04,D Ferreira,Rajasthan Royals,5,35.61,9.67,9.67
+1527682,2026-04-04,Dhruv Jurel,Rajasthan Royals,161,50.02,38.86,55.4
+1527682,2026-04-04,GD Phillips,Gujarat Titans,23,34.87,30.44,33.6
+1527682,2026-04-04,JC Archer,Rajasthan Royals,31,57.38,64.4,60.8
+1527682,2026-04-04,JC Buttler,Gujarat Titans,68,65.2,71.3,48.0
+1527682,2026-04-04,K Rabada,Gujarat Titans,122,53.01,65.25,27.6
+1527682,2026-04-04,Kumar Kushagra,Gujarat Titans,42,34.38,6.25,6.25
+1527682,2026-04-04,M Prasidh Krishna,Gujarat Titans,41,56.95,52.48,62.2
+1527682,2026-04-04,M Shahrukh Khan,Gujarat Titans,25,38.7,31.45,44.4
+1527682,2026-04-04,Mohammed Siraj,Gujarat Titans,49,49.04,50.62,21.6
+1527682,2026-04-04,N Burger,Rajasthan Royals,41,52.09,66.67,70.4
+1527682,2026-04-04,R Parag,Rajasthan Royals,51,55.96,45.24,78.2
+1527682,2026-04-04,R Tewatia,Gujarat Titans,26,33.46,36.89,17.0
+1527682,2026-04-04,RA Jadeja,Rajasthan Royals,24,67.41,57.63,87.6
+1527682,2026-04-04,Rashid Khan,Gujarat Titans,76,53.49,65.53,32.0
+1527682,2026-04-04,Ravi Bishnoi,Rajasthan Royals,139,47.31,46.35,29.6
+1527682,2026-04-04,SO Hetmyer,Rajasthan Royals,46,37.15,39.26,27.2
+1527682,2026-04-04,Sandeep Sharma,Rajasthan Royals,12,48.58,51.3,40.6
+1527682,2026-04-04,TU Deshpande,Rajasthan Royals,49,48.2,47.28,34.0
+1527682,2026-04-04,V Suryavanshi,Rajasthan Royals,71,61.81,83.25,67.8
+1527682,2026-04-04,Washington Sundar,Gujarat Titans,12,52.22,44.34,56.4
+1527682,2026-04-04,YBK Jaiswal,Rajasthan Royals,113,66.0,69.85,77.8
+1527683,2026-04-05,A Badoni,Lucknow Super Giants,20,44.0,37.72,49.2
+1527683,2026-04-05,AK Markram,Lucknow Super Giants,101,62.61,55.36,54.6
+1527683,2026-04-05,Abdul Samad,Lucknow Super Giants,30,36.66,30.83,39.0
+1527683,2026-04-05,Abhishek Sharma,Sunrisers Hyderabad,2,61.72,57.04,83.0
+1527683,2026-04-05,Aniket Verma,Sunrisers Hyderabad,6,42.67,40.5,41.8
+1527683,2026-04-05,Avesh Khan,Lucknow Super Giants,79,50.46,51.85,43.4
+1527683,2026-04-05,DS Rathi,Lucknow Super Giants,35,50.59,47.0,44.2
+1527683,2026-04-05,E Malinga,Sunrisers Hyderabad,43,52.91,70.56,80.2
+1527683,2026-04-05,H Klaasen,Sunrisers Hyderabad,110,65.3,65.82,103.0
+1527683,2026-04-05,HV Patel,Sunrisers Hyderabad,22,50.47,57.68,28.8
+1527683,2026-04-05,Harsh Dubey,Sunrisers Hyderabad,80,55.85,60.6,60.6
+1527683,2026-04-05,Ishan Kishan,Sunrisers Hyderabad,29,57.26,55.57,106.0
+1527683,2026-04-05,JD Unadkat,Sunrisers Hyderabad,4,54.82,47.57,81.0
+1527683,2026-04-05,LS Livingstone,Sunrisers Hyderabad,38,47.32,57.69,16.0
+1527683,2026-04-05,M Siddharth,Lucknow Super Giants,52,44.74,32.0,32.0
+1527683,2026-04-05,MD Choudhary,Lucknow Super Giants,6,35.61,26.0,26.0
+1527683,2026-04-05,MR Marsh,Lucknow Super Giants,26,69.43,73.29,112.4
+1527683,2026-04-05,Mohammed Shami,Lucknow Super Giants,88,50.47,53.18,22.0
+1527683,2026-04-05,N Pooran,Lucknow Super Giants,5,59.41,56.45,54.0
+1527683,2026-04-05,Nithish Kumar Reddy,Sunrisers Hyderabad,123,46.28,46.13,56.8
+1527683,2026-04-05,Prince Yadav,Lucknow Super Giants,99,46.83,42.29,44.8
+1527683,2026-04-05,RR Pant,Lucknow Super Giants,146,54.85,63.05,70.0
+1527683,2026-04-05,Shivang Kumar,Sunrisers Hyderabad,48,51.51,24.0,24.0
+1527683,2026-04-05,TM Head,Sunrisers Hyderabad,15,58.78,64.4,64.8
+1527684,2026-04-05,A Kamboj,Chennai Super Kings,67,51.18,52.31,75.6
+1527684,2026-04-05,A Mhatre,Chennai Super Kings,5,64.49,76.56,67.2
+1527684,2026-04-05,Abhinandan Singh,Royal Challengers Bengaluru,78,46.31,43.0,43.0
+1527684,2026-04-05,B Kumar,Royal Challengers Bengaluru,107,51.4,53.82,52.4
+1527684,2026-04-05,D Padikkal,Royal Challengers Bengaluru,116,55.06,51.53,83.4
+1527684,2026-04-05,J Overton,Chennai Super Kings,116,42.33,25.75,25.75
+1527684,2026-04-05,JA Duffy,Royal Challengers Bengaluru,65,56.13,115.0,115.0
+1527684,2026-04-05,JM Sharma,Royal Challengers Bengaluru,24,48.75,45.95,67.0
+1527684,2026-04-05,KH Pandya,Royal Challengers Bengaluru,67,50.53,54.91,36.2
+1527684,2026-04-05,KK Ahmed,Chennai Super Kings,13,45.91,52.56,20.2
+1527684,2026-04-05,Kartik Sharma,Chennai Super Kings,16,35.61,16.5,16.5
+1527684,2026-04-05,MJ Henry,Chennai Super Kings,4,43.71,24.25,29.4
+1527684,2026-04-05,Noor Ahmad,Chennai Super Kings,26,51.4,55.18,67.6
+1527684,2026-04-05,PD Salt,Royal Challengers Bengaluru,90,61.4,72.63,82.8
+1527684,2026-04-05,PR Veer,Chennai Super Kings,83,35.61,14.0,14.0
+1527684,2026-04-05,R Shepherd,Royal Challengers Bengaluru,4,51.0,48.42,65.4
+1527684,2026-04-05,RD Gaikwad,Chennai Super Kings,17,56.89,68.93,39.4
+1527684,2026-04-05,RM Patidar,Royal Challengers Bengaluru,118,51.08,54.51,41.6
+1527684,2026-04-05,S Dube,Chennai Super Kings,72,48.64,50.58,57.8
+1527684,2026-04-05,SN Khan,Chennai Super Kings,112,43.95,27.27,42.0
+1527684,2026-04-05,SV Samson,Chennai Super Kings,19,52.32,56.52,44.6
+1527684,2026-04-05,Suyash Sharma,Royal Challengers Bengaluru,47,43.35,35.14,43.6
+1527684,2026-04-05,TH David,Royal Challengers Bengaluru,148,42.88,40.51,27.4
+1527684,2026-04-05,V Kohli,Royal Challengers Bengaluru,62,73.61,64.51,87.0
+1527685,2026-04-06,A Raghuvanshi,Kolkata Knight Riders,11,49.89,48.83,64.0
+1527685,2026-04-06,AM Rahane,Kolkata Knight Riders,16,50.39,50.44,64.8
+1527685,2026-04-06,AS Roy,Kolkata Knight Riders,4,41.87,32.23,22.8
+1527685,2026-04-06,Arshdeep Singh,Punjab Kings,6,48.58,50.61,33.8
+1527685,2026-04-06,C Connolly,Punjab Kings,4,57.79,109.0,109.0
+1527685,2026-04-06,C Green,Kolkata Knight Riders,12,61.75,70.03,76.2
+1527685,2026-04-06,FH Allen,Kolkata Knight Riders,14,56.87,75.5,75.5
+1527685,2026-04-06,Kartik Tyagi,Kolkata Knight Riders,4,42.29,35.36,19.2
+1527685,2026-04-06,M Jansen,Punjab Kings,4,53.05,54.92,63.0
+1527685,2026-04-06,MP Stoinis,Punjab Kings,4,39.65,52.61,29.0
+1527685,2026-04-06,N Wadhera,Punjab Kings,4,44.75,41.1,36.0
+1527685,2026-04-06,Navdeep Saini,Kolkata Knight Riders,4,45.1,39.87,48.4
+1527685,2026-04-06,P Simran Singh,Punjab Kings,20,61.18,55.98,53.6
+1527685,2026-04-06,R Powell,Kolkata Knight Riders,4,33.74,35.04,22.6
+1527685,2026-04-06,RK Singh,Kolkata Knight Riders,4,46.15,44.12,56.2
+1527685,2026-04-06,Ramandeep Singh,Kolkata Knight Riders,4,33.46,26.56,15.0
+1527685,2026-04-06,SS Iyer,Punjab Kings,4,56.65,56.5,72.0
+1527685,2026-04-06,Shashank Singh,Punjab Kings,4,42.88,40.0,34.8
+1527685,2026-04-06,VG Arora,Kolkata Knight Riders,4,51.12,49.47,61.0
+1527685,2026-04-06,Vijaykumar Vyshak,Punjab Kings,4,50.4,50.06,68.6
+1527685,2026-04-06,XC Bartlett,Punjab Kings,72,44.19,38.67,33.8
+1527685,2026-04-06,YS Chahal,Punjab Kings,4,50.64,55.41,42.6
+1527686,2026-04-07,AM Ghazanfar,Mumbai Indians,74,51.49,4.0,4.0
+1527686,2026-04-07,D Ferreira,Rajasthan Royals,4,34.38,8.5,8.5
+1527686,2026-04-07,DL Chahar,Mumbai Indians,15,47.31,47.36,43.4
+1527686,2026-04-07,Dhruv Jurel,Rajasthan Royals,22,53.95,41.7,83.4
+1527686,2026-04-07,HH Pandya,Mumbai Indians,24,54.96,60.09,52.6
+1527686,2026-04-07,JC Archer,Rajasthan Royals,57,57.53,63.78,58.2
+1527686,2026-04-07,JJ Bumrah,Mumbai Indians,16,52.7,59.39,31.4
+1527686,2026-04-07,N Burger,Rajasthan Royals,68,51.73,63.0,62.4
+1527686,2026-04-07,Naman Dhir,Mumbai Indians,57,43.29,41.76,40.8
+1527686,2026-04-07,R Parag,Rajasthan Royals,46,56.79,45.31,74.6
+1527686,2026-04-07,RA Jadeja,Rajasthan Royals,4,67.61,57.5,60.8
+1527686,2026-04-07,RD Rickelton,Mumbai Indians,18,63.14,73.88,70.8
+1527686,2026-04-07,RG Sharma,Mumbai Indians,9,60.6,55.64,90.0
+1527686,2026-04-07,Ravi Bishnoi,Rajasthan Royals,68,49.63,47.52,54.8
+1527686,2026-04-07,SA Yadav,Mumbai Indians,16,65.52,55.02,80.2
+1527686,2026-04-07,SE Rutherford,Mumbai Indians,53,36.66,36.8,31.4
+1527686,2026-04-07,SN Thakur,Mumbai Indians,42,48.58,50.4,40.6
+1527686,2026-04-07,SO Hetmyer,Rajasthan Royals,18,37.15,39.34,36.0
+1527686,2026-04-07,Sandeep Sharma,Rajasthan Royals,89,49.04,51.01,39.6
+1527686,2026-04-07,TA Boult,Mumbai Indians,5,52.91,57.59,35.4
+1527686,2026-04-07,TU Deshpande,Rajasthan Royals,31,48.2,47.32,43.8
+1527686,2026-04-07,Tilak Varma,Mumbai Indians,44,52.64,57.91,42.8
+1527686,2026-04-07,V Suryavanshi,Rajasthan Royals,87,66.16,81.89,81.6
+1527686,2026-04-07,YBK Jaiswal,Rajasthan Royals,171,67.37,70.49,93.0
+1527687,2026-04-08,AR Patel,Delhi Capitals,6,62.46,61.71,34.6
+1527687,2026-04-08,Ashok Sharma,Gujarat Titans,0,48.0,46.0,46.0
+1527687,2026-04-08,B Sai Sudharsan,Gujarat Titans,44,62.44,84.4,86.4
+1527687,2026-04-08,DA Miller,Delhi Capitals,85,38.18,45.93,30.8
+1527687,2026-04-08,GD Phillips,Gujarat Titans,36,34.21,29.7,27.2
+1527687,2026-04-08,JC Buttler,Gujarat Titans,132,65.2,71.27,49.2
+1527687,2026-04-08,K Rabada,Gujarat Titans,13,53.49,65.91,44.0
+1527687,2026-04-08,KL Rahul,Delhi Capitals,182,58.89,70.53,66.6
+1527687,2026-04-08,Kuldeep Yadav,Delhi Capitals,46,48.78,48.75,45.4
+1527687,2026-04-08,L Ngidi,Delhi Capitals,47,58.0,75.83,62.6
+1527687,2026-04-08,M Prasidh Krishna,Gujarat Titans,65,55.25,52.31,62.8
+1527687,2026-04-08,M Shahrukh Khan,Gujarat Titans,4,37.61,31.33,48.6
+1527687,2026-04-08,Mohammed Siraj,Gujarat Titans,36,48.58,50.61,26.8
+1527687,2026-04-08,Mukesh Kumar,Delhi Capitals,74,49.31,49.76,47.8
+1527687,2026-04-08,N Rana,Delhi Capitals,29,47.71,52.39,29.2
+1527687,2026-04-08,P Nissanka,Delhi Capitals,85,46.63,44.5,44.5
+1527687,2026-04-08,R Tewatia,Gujarat Titans,13,33.46,36.79,21.4
+1527687,2026-04-08,Rashid Khan,Gujarat Titans,122,53.49,65.61,45.6
+1527687,2026-04-08,Sameer Rizvi,Delhi Capitals,2,59.97,43.38,105.0
+1527687,2026-04-08,Shubman Gill,Gujarat Titans,140,68.14,63.61,75.0
+1527687,2026-04-08,T Natarajan,Delhi Capitals,8,46.49,48.24,37.0
+1527687,2026-04-08,T Stubbs,Delhi Capitals,11,50.0,50.77,43.0
+1527687,2026-04-08,V Nigam,Delhi Capitals,25,50.52,52.81,39.6
+1527687,2026-04-08,Washington Sundar,Gujarat Titans,110,48.39,43.87,50.8
+1527688,2026-04-09,A Badoni,Lucknow Super Giants,110,44.0,37.41,24.8
+1527688,2026-04-09,A Raghuvanshi,Kolkata Knight Riders,95,50.96,47.32,51.4
+1527688,2026-04-09,AK Markram,Lucknow Super Giants,50,64.14,56.14,70.6
+1527688,2026-04-09,AM Rahane,Kolkata Knight Riders,83,51.99,50.27,55.6
+1527688,2026-04-09,AS Roy,Kolkata Knight Riders,89,41.4,30.21,21.4
+1527688,2026-04-09,Abdul Samad,Lucknow Super Giants,6,36.66,30.82,26.8
+1527688,2026-04-09,Avesh Khan,Lucknow Super Giants,51,51.78,52.21,46.0
+1527688,2026-04-09,C Green,Kolkata Knight Riders,88,61.31,68.22,55.0
+1527688,2026-04-09,DS Rathi,Lucknow Super Giants,53,50.59,46.14,48.4
+1527688,2026-04-09,FH Allen,Kolkata Knight Riders,21,55.06,55.0,55.0
+1527688,2026-04-09,Kartik Tyagi,Kolkata Knight Riders,46,41.14,34.0,19.0
+1527688,2026-04-09,M Siddharth,Lucknow Super Giants,43,48.25,35.33,41.0
+1527688,2026-04-09,MD Choudhary,Lucknow Super Giants,122,35.61,16.0,16.0
+1527688,2026-04-09,MR Marsh,Lucknow Super Giants,31,64.73,72.46,117.2
+1527688,2026-04-09,Mohammed Shami,Lucknow Super Giants,24,50.47,53.46,39.4
+1527688,2026-04-09,N Pooran,Lucknow Super Giants,23,58.42,55.89,50.6
+1527688,2026-04-09,Navdeep Saini,Kolkata Knight Riders,4,41.85,38.75,49.0
+1527688,2026-04-09,Prince Yadav,Lucknow Super Giants,36,48.45,49.38,61.8
+1527688,2026-04-09,R Powell,Kolkata Knight Riders,87,33.74,33.97,21.0
+1527688,2026-04-09,RK Singh,Kolkata Knight Riders,16,44.48,43.46,46.4
+1527688,2026-04-09,RR Pant,Lucknow Super Giants,18,58.97,63.7,92.0
+1527688,2026-04-09,Ramandeep Singh,Kolkata Knight Riders,12,33.46,25.88,15.0
+1527688,2026-04-09,SP Narine,Kolkata Knight Riders,54,70.49,69.99,65.0
+1527688,2026-04-09,VG Arora,Kolkata Knight Riders,76,47.47,48.17,51.8
+1527689,2026-04-10,Abhinandan Singh,Royal Challengers Bengaluru,0,50.4,60.5,60.5
+1527689,2026-04-10,B Kumar,Royal Challengers Bengaluru,26,50.43,54.09,63.4
+1527689,2026-04-10,Brijesh Sharma,Rajasthan Royals,84,50.03,56.0,56.0
+1527689,2026-04-10,D Ferreira,Rajasthan Royals,12,34.38,7.6,7.6
+1527689,2026-04-10,D Padikkal,Royal Challengers Bengaluru,30,53.99,52.38,82.0
+1527689,2026-04-10,Dhruv Jurel,Rajasthan Royals,161,53.58,41.25,85.8
+1527689,2026-04-10,JC Archer,Rajasthan Royals,68,56.97,63.65,61.2
+1527689,2026-04-10,JM Sharma,Royal Challengers Bengaluru,17,50.14,45.56,62.2
+1527689,2026-04-10,JR Hazlewood,Royal Challengers Bengaluru,78,55.65,61.97,78.4
+1527689,2026-04-10,KH Pandya,Royal Challengers Bengaluru,80,49.92,54.99,37.0
+1527689,2026-04-10,N Burger,Rajasthan Royals,9,52.2,63.62,58.6
+1527689,2026-04-10,PD Salt,Royal Challengers Bengaluru,2,60.99,73.11,72.4
+1527689,2026-04-10,R Parag,Rajasthan Royals,7,57.39,45.31,39.0
+1527689,2026-04-10,R Shepherd,Royal Challengers Bengaluru,46,47.1,46.2,49.0
+1527689,2026-04-10,RA Jadeja,Rajasthan Royals,66,58.58,57.29,45.4
+1527689,2026-04-10,RM Patidar,Royal Challengers Bengaluru,119,53.33,55.95,60.0
+1527689,2026-04-10,Ravi Bishnoi,Rajasthan Royals,80,49.26,47.78,67.6
+1527689,2026-04-10,SO Hetmyer,Rajasthan Royals,30,37.15,39.1,28.6
+1527689,2026-04-10,Sandeep Sharma,Rajasthan Royals,37,48.58,51.29,49.0
+1527689,2026-04-10,TH David,Royal Challengers Bengaluru,26,49.31,42.58,46.8
+1527689,2026-04-10,V Kohli,Royal Challengers Bengaluru,82,67.95,64.5,81.2
+1527689,2026-04-10,V Suryavanshi,Rajasthan Royals,174,66.16,82.4,96.6
+1527689,2026-04-10,VR Iyer,Royal Challengers Bengaluru,59,40.89,51.82,14.8
+1527689,2026-04-10,YBK Jaiswal,Rajasthan Royals,29,68.16,71.94,112.8
+1527690,2026-04-11,Abhishek Sharma,Sunrisers Hyderabad,161,57.89,56.35,57.6
+1527690,2026-04-11,Aniket Verma,Sunrisers Hyderabad,40,36.66,38.47,40.4
+1527690,2026-04-11,Arshdeep Singh,Punjab Kings,76,49.04,50.09,34.0
+1527690,2026-04-11,C Connolly,Punjab Kings,27,65.7,74.0,74.0
+1527690,2026-04-11,E Malinga,Sunrisers Hyderabad,4,52.09,67.8,70.4
+1527690,2026-04-11,H Klaasen,Sunrisers Hyderabad,65,65.5,66.67,108.8
+1527690,2026-04-11,HV Patel,Sunrisers Hyderabad,0,50.47,57.38,24.6
+1527690,2026-04-11,Harsh Dubey,Sunrisers Hyderabad,48,55.46,63.83,69.2
+1527690,2026-04-11,Ishan Kishan,Sunrisers Hyderabad,57,55.87,55.35,94.8
+1527690,2026-04-11,JD Unadkat,Sunrisers Hyderabad,2,49.51,47.19,71.6
+1527690,2026-04-11,M Jansen,Punjab Kings,15,51.52,53.62,49.2
+1527690,2026-04-11,MP Stoinis,Punjab Kings,10,36.09,52.18,18.2
+1527690,2026-04-11,N Wadhera,Punjab Kings,24,38.62,40.17,33.6
+1527690,2026-04-11,Nithish Kumar Reddy,Sunrisers Hyderabad,11,58.2,48.61,68.8
+1527690,2026-04-11,P Simran Singh,Punjab Kings,115,54.31,55.33,49.2
+1527690,2026-04-11,Priyansh Arya,Punjab Kings,125,54.22,65.75,45.0
+1527690,2026-04-11,S Arora,Sunrisers Hyderabad,19,35.61,10.5,10.5
+1527690,2026-04-11,SS Iyer,Punjab Kings,137,52.89,56.11,70.0
+1527690,2026-04-11,Shashank Singh,Punjab Kings,99,37.15,39.2,34.2
+1527690,2026-04-11,Shivang Kumar,Sunrisers Hyderabad,106,50.75,36.0,36.0
+1527690,2026-04-11,TM Head,Sunrisers Hyderabad,76,54.85,63.2,67.0
+1527690,2026-04-11,Vijaykumar Vyshak,Punjab Kings,1,47.38,47.63,55.0
+1527690,2026-04-11,XC Bartlett,Punjab Kings,53,45.1,43.43,36.4
+1527690,2026-04-11,YS Chahal,Punjab Kings,5,50.47,55.12,41.0
+1527691,2026-04-11,A Kamboj,Chennai Super Kings,117,54.0,53.36,81.0
+1527691,2026-04-11,A Mhatre,Chennai Super Kings,111,58.44,69.4,66.2
+1527691,2026-04-11,AJ Hosein,Chennai Super Kings,16,61.14,68.0,68.0
+1527691,2026-04-11,AR Patel,Delhi Capitals,40,56.54,61.37,33.0
+1527691,2026-04-11,Ashutosh Sharma,Delhi Capitals,45,33.74,35.88,27.2
+1527691,2026-04-11,D Brevis,Chennai Super Kings,32,60.91,64.25,83.0
+1527691,2026-04-11,DA Miller,Delhi Capitals,31,47.05,46.2,41.8
+1527691,2026-04-11,J Overton,Chennai Super Kings,167,49.76,43.8,43.8
+1527691,2026-04-11,KK Ahmed,Chennai Super Kings,31,46.9,52.03,20.0
+1527691,2026-04-11,KL Rahul,Delhi Capitals,42,64.71,71.28,59.4
+1527691,2026-04-11,Kuldeep Yadav,Delhi Capitals,5,48.78,48.73,53.0
+1527691,2026-04-11,L Ngidi,Delhi Capitals,11,56.67,74.32,71.8
+1527691,2026-04-11,Mukesh Kumar,Delhi Capitals,11,49.31,50.46,60.6
+1527691,2026-04-11,Noor Ahmad,Chennai Super Kings,42,51.52,54.45,42.6
+1527691,2026-04-11,P Nissanka,Delhi Capitals,95,54.72,58.0,58.0
+1527691,2026-04-11,RD Gaikwad,Chennai Super Kings,23,51.79,68.23,19.0
+1527691,2026-04-11,S Dube,Chennai Super Kings,44,53.51,50.84,56.4
+1527691,2026-04-11,SN Khan,Chennai Super Kings,12,45.32,28.87,55.2
+1527691,2026-04-11,SV Samson,Chennai Super Kings,225,52.31,56.31,34.6
+1527691,2026-04-11,Sameer Rizvi,Delhi Capitals,14,53.17,40.94,104.6
+1527691,2026-04-11,T Natarajan,Delhi Capitals,2,47.15,47.64,37.8
+1527691,2026-04-11,T Stubbs,Delhi Capitals,110,49.48,49.67,36.6
+1527692,2026-04-12,A Badoni,Lucknow Super Giants,17,46.87,38.64,45.4
+1527692,2026-04-12,AK Markram,Lucknow Super Giants,76,65.05,56.03,74.8
+1527692,2026-04-12,Abdul Samad,Lucknow Super Giants,30,33.74,30.44,26.6
+1527692,2026-04-12,Ashok Sharma,Gujarat Titans,78,49.56,30.67,30.67
+1527692,2026-04-12,Avesh Khan,Lucknow Super Giants,19,50.23,52.19,47.4
+1527692,2026-04-12,B Sai Sudharsan,Gujarat Titans,31,70.78,83.47,86.6
+1527692,2026-04-12,DS Rathi,Lucknow Super Giants,40,50.11,46.6,51.8
+1527692,2026-04-12,GD Phillips,Gujarat Titans,20,34.21,30.27,26.2
+1527692,2026-04-12,JC Buttler,Gujarat Titans,128,63.96,71.76,73.2
+1527692,2026-04-12,K Rabada,Gujarat Titans,35,53.49,65.3,36.4
+1527692,2026-04-12,M Prasidh Krishna,Gujarat Titans,147,53.89,52.49,74.2
+1527692,2026-04-12,M Shahrukh Khan,Gujarat Titans,12,33.74,30.86,25.2
+1527692,2026-04-12,MD Choudhary,Lucknow Super Giants,32,50.09,51.33,51.33
+1527692,2026-04-12,MR Marsh,Lucknow Super Giants,25,60.34,71.74,97.6
+1527692,2026-04-12,Mohammed Shami,Lucknow Super Giants,68,50.47,53.22,42.0
+1527692,2026-04-12,Mohammed Siraj,Gujarat Titans,53,48.58,50.48,31.2
+1527692,2026-04-12,N Pooran,Lucknow Super Giants,35,54.23,55.54,37.4
+1527692,2026-04-12,Prince Yadav,Lucknow Super Giants,43,51.07,47.89,67.0
+1527692,2026-04-12,R Tewatia,Gujarat Titans,26,33.46,36.58,22.8
+1527692,2026-04-12,RR Pant,Lucknow Super Giants,48,58.71,63.34,91.0
+1527692,2026-04-12,Rashid Khan,Gujarat Titans,15,57.53,66.01,69.2
+1527692,2026-04-12,Shubman Gill,Gujarat Titans,116,66.94,64.24,69.2
+1527692,2026-04-12,Washington Sundar,Gujarat Titans,51,53.55,44.83,68.0
+1527693,2026-04-12,B Kumar,Royal Challengers Bengaluru,18,52.38,53.95,61.0
+1527693,2026-04-12,D Padikkal,Royal Challengers Bengaluru,4,56.46,52.09,67.6
+1527693,2026-04-12,HH Pandya,Mumbai Indians,129,56.98,59.86,56.0
+1527693,2026-04-12,JA Duffy,Royal Challengers Bengaluru,46,55.15,90.0,90.0
+1527693,2026-04-12,JJ Bumrah,Mumbai Indians,11,52.56,59.1,24.0
+1527693,2026-04-12,JM Sharma,Royal Challengers Bengaluru,18,44.48,45.07,29.0
+1527693,2026-04-12,KH Pandya,Royal Challengers Bengaluru,43,50.86,55.17,50.8
+1527693,2026-04-12,M Markande,Mumbai Indians,-1,43.42,44.62,38.0
+1527693,2026-04-12,MJ Santner,Mumbai Indians,53,48.83,48.06,68.2
+1527693,2026-04-12,Naman Dhir,Mumbai Indians,5,45.75,42.35,44.2
+1527693,2026-04-12,PD Salt,Royal Challengers Bengaluru,160,58.18,71.19,59.6
+1527693,2026-04-12,R Shepherd,Royal Challengers Bengaluru,16,46.28,46.19,51.4
+1527693,2026-04-12,RD Rickelton,Mumbai Indians,79,62.81,70.59,70.0
+1527693,2026-04-12,RG Sharma,Mumbai Indians,39,59.78,55.47,83.4
+1527693,2026-04-12,RM Patidar,Royal Challengers Bengaluru,125,59.38,57.36,78.2
+1527693,2026-04-12,Rasikh Salam,Royal Challengers Bengaluru,50,44.19,38.46,40.6
+1527693,2026-04-12,SA Yadav,Mumbai Indians,71,64.48,54.79,60.4
+1527693,2026-04-12,SE Rutherford,Mumbai Indians,147,42.18,37.42,25.6
+1527693,2026-04-12,SN Thakur,Mumbai Indians,31,48.58,50.32,40.4
+1527693,2026-04-12,Suyash Sharma,Royal Challengers Bengaluru,66,44.19,35.55,46.8
+1527693,2026-04-12,TA Boult,Mumbai Indians,41,50.31,57.16,28.0
+1527693,2026-04-12,TH David,Royal Challengers Bengaluru,74,44.48,42.26,43.8
+1527693,2026-04-12,Tilak Varma,Mumbai Indians,13,52.83,57.67,50.6
+1527693,2026-04-12,V Kohli,Royal Challengers Bengaluru,90,73.12,64.56,75.2
+1529264,2026-04-13,Abhishek Sharma,Sunrisers Hyderabad,10,61.26,57.64,72.6
+1529264,2026-04-13,Aniket Verma,Sunrisers Hyderabad,14,38.5,38.56,35.6
+1529264,2026-04-13,D Ferreira,Rajasthan Royals,139,33.93,8.33,7.4
+1529264,2026-04-13,Dhruv Jurel,Rajasthan Royals,16,62.72,43.91,96.6
+1529264,2026-04-13,E Malinga,Sunrisers Hyderabad,71,50.71,62.0,52.4
+1529264,2026-04-13,H Klaasen,Sunrisers Hyderabad,74,63.27,66.64,109.4
+1529264,2026-04-13,Harsh Dubey,Sunrisers Hyderabad,6,56.55,61.57,71.8
+1529264,2026-04-13,Ishan Kishan,Sunrisers Hyderabad,197,57.32,55.37,69.8
+1529264,2026-04-13,JC Archer,Rajasthan Royals,79,55.43,63.73,62.4
+1529264,2026-04-13,N Burger,Rajasthan Royals,19,50.15,57.56,49.8
+1529264,2026-04-13,Nithish Kumar Reddy,Sunrisers Hyderabad,85,52.98,47.44,62.2
+1529264,2026-04-13,R Parag,Rajasthan Royals,51,49.84,44.87,28.8
+1529264,2026-04-13,RA Jadeja,Rajasthan Royals,75,57.44,57.33,56.6
+1529264,2026-04-13,Ravi Bishnoi,Rajasthan Royals,7,48.61,48.17,70.8
+1529264,2026-04-13,S Arora,Sunrisers Hyderabad,70,35.61,13.33,13.33
+1529264,2026-04-13,Sandeep Sharma,Rajasthan Royals,42,48.58,51.19,43.2
+1529264,2026-04-13,Shivang Kumar,Sunrisers Hyderabad,9,58.08,59.33,59.33
+1529264,2026-04-13,TM Head,Sunrisers Hyderabad,34,55.42,63.5,74.8
+1529264,2026-04-13,TU Deshpande,Rajasthan Royals,94,47.68,46.98,41.2
+1529264,2026-04-13,V Suryavanshi,Rajasthan Royals,2,64.94,90.73,112.6
+1529264,2026-04-13,YBK Jaiswal,Rajasthan Royals,5,70.92,71.33,95.0
+1529265,2026-04-14,A Kamboj,Chennai Super Kings,73,55.67,57.6,92.2
+1529265,2026-04-14,A Mhatre,Chennai Super Kings,88,62.76,73.18,69.4
+1529265,2026-04-14,A Raghuvanshi,Kolkata Knight Riders,55,49.89,49.15,67.8
+1529265,2026-04-14,AJ Hosein,Chennai Super Kings,43,46.31,42.0,42.0
+1529265,2026-04-14,AM Rahane,Kolkata Knight Riders,48,50.33,50.44,55.0
+1529265,2026-04-14,AS Roy,Kolkata Knight Riders,46,42.18,34.13,39.2
+1529265,2026-04-14,C Green,Kolkata Knight Riders,-1,59.68,68.82,49.6
+1529265,2026-04-14,CV Varun,Kolkata Knight Riders,10,50.47,55.01,41.2
+1529265,2026-04-14,D Brevis,Chennai Super Kings,87,58.18,62.35,75.4
+1529265,2026-04-14,FH Allen,Kolkata Knight Riders,5,51.11,46.5,46.5
+1529265,2026-04-14,Gurjapneet Singh,Chennai Super Kings,13,50.34,50.0,50.0
+1529265,2026-04-14,J Overton,Chennai Super Kings,19,61.01,64.33,73.8
+1529265,2026-04-14,KK Ahmed,Chennai Super Kings,48,46.9,51.75,25.0
+1529265,2026-04-14,Kartik Tyagi,Kolkata Knight Riders,81,41.42,34.5,27.8
+1529265,2026-04-14,Noor Ahmad,Chennai Super Kings,118,52.82,54.15,42.6
+1529265,2026-04-14,R Powell,Kolkata Knight Riders,65,36.66,35.73,24.4
+1529265,2026-04-14,RD Gaikwad,Chennai Super Kings,23,51.97,67.63,21.0
+1529265,2026-04-14,RK Singh,Kolkata Knight Riders,6,43.7,43.02,39.8
+1529265,2026-04-14,Ramandeep Singh,Kolkata Knight Riders,77,33.46,25.47,15.8
+1529265,2026-04-14,S Dube,Chennai Super Kings,37,52.79,50.76,51.8
+1529265,2026-04-14,SN Khan,Chennai Super Kings,51,46.56,28.56,53.6
+1529265,2026-04-14,SP Narine,Kolkata Knight Riders,103,64.99,69.91,67.6
+1529265,2026-04-14,SV Samson,Chennai Super Kings,92,56.45,57.25,69.6
+1529265,2026-04-14,VG Arora,Kolkata Knight Riders,43,49.53,48.94,47.2
+1529266,2026-04-15,A Badoni,Lucknow Super Giants,72,44.0,38.28,32.4
+1529266,2026-04-15,AK Markram,Lucknow Super Giants,22,63.05,56.36,66.4
+1529266,2026-04-15,Abdul Samad,Lucknow Super Giants,2,34.65,30.43,30.2
+1529266,2026-04-15,Avesh Khan,Lucknow Super Giants,79,49.56,51.77,49.6
+1529266,2026-04-15,B Kumar,Royal Challengers Bengaluru,116,53.2,53.76,55.2
+1529266,2026-04-15,D Padikkal,Royal Challengers Bengaluru,26,51.45,51.47,68.0
+1529266,2026-04-15,DS Rathi,Lucknow Super Giants,10,49.67,46.19,46.6
+1529266,2026-04-15,GF Linde,Lucknow Super Giants,16,46.31,41.0,41.0
+1529266,2026-04-15,JM Sharma,Royal Challengers Bengaluru,55,43.08,44.61,26.2
+1529266,2026-04-15,JR Hazlewood,Royal Challengers Bengaluru,59,55.22,62.38,92.0
+1529266,2026-04-15,KH Pandya,Royal Challengers Bengaluru,82,51.02,55.08,56.6
+1529266,2026-04-15,MD Choudhary,Lucknow Super Giants,81,48.85,46.5,46.5
+1529266,2026-04-15,MR Marsh,Lucknow Super Giants,72,66.1,70.95,56.4
+1529266,2026-04-15,Mohammed Shami,Lucknow Super Giants,7,51.63,53.34,45.8
+1529266,2026-04-15,N Pooran,Lucknow Super Giants,13,49.49,55.32,20.4
+1529266,2026-04-15,PD Salt,Royal Challengers Bengaluru,23,62.43,73.53,68.4
+1529266,2026-04-15,Prince Yadav,Lucknow Super Giants,112,50.4,47.4,62.0
+1529266,2026-04-15,R Shepherd,Royal Challengers Bengaluru,28,44.28,44.82,45.4
+1529266,2026-04-15,RM Patidar,Royal Challengers Bengaluru,71,55.01,58.83,97.4
+1529266,2026-04-15,RR Pant,Lucknow Super Giants,5,59.19,63.22,94.2
+1529266,2026-04-15,Rasikh Salam,Royal Challengers Bengaluru,163,45.47,39.29,38.4
+1529266,2026-04-15,Suyash Sharma,Royal Challengers Bengaluru,11,45.97,36.57,59.6
+1529266,2026-04-15,TH David,Royal Challengers Bengaluru,36,46.63,42.85,57.4
+1529266,2026-04-15,V Kohli,Royal Challengers Bengaluru,89,68.96,64.66,88.4
+1529267,2026-04-16,AM Ghazanfar,Mumbai Indians,72,46.31,39.0,39.0
+1529267,2026-04-16,Arshdeep Singh,Punjab Kings,123,48.58,50.39,48.0
+1529267,2026-04-16,C Connolly,Punjab Kings,39,54.17,62.25,62.25
+1529267,2026-04-16,DL Chahar,Mumbai Indians,8,46.25,47.03,35.8
+1529267,2026-04-16,HH Pandya,Mumbai Indians,21,64.3,60.3,70.8
+1529267,2026-04-16,JJ Bumrah,Mumbai Indians,11,50.64,58.78,15.2
+1529267,2026-04-16,M Jansen,Punjab Kings,42,49.87,52.65,44.6
+1529267,2026-04-16,MP Stoinis,Punjab Kings,22,36.09,51.81,10.8
+1529267,2026-04-16,Naman Dhir,Mumbai Indians,104,42.67,40.96,41.2
+1529267,2026-04-16,P Simran Singh,Punjab Kings,158,55.44,56.39,69.4
+1529267,2026-04-16,Priyansh Arya,Punjab Kings,33,58.58,68.57,67.0
+1529267,2026-04-16,Q de Kock,Mumbai Indians,220,49.37,62.81,23.2
+1529267,2026-04-16,RD Rickelton,Mumbai Indians,6,64.44,71.06,70.0
+1529267,2026-04-16,SA Yadav,Mumbai Indians,2,64.84,54.89,59.6
+1529267,2026-04-16,SE Rutherford,Mumbai Indians,5,47.15,41.48,54.6
+1529267,2026-04-16,SN Thakur,Mumbai Indians,30,48.58,50.15,46.4
+1529267,2026-04-16,SS Iyer,Punjab Kings,128,59.83,56.7,62.0
+1529267,2026-04-16,Shashank Singh,Punjab Kings,45,44.48,40.5,52.8
+1529267,2026-04-16,Tilak Varma,Mumbai Indians,20,50.53,56.9,40.2
+1529267,2026-04-16,Vijaykumar Vyshak,Punjab Kings,17,45.1,45.3,46.0
+1529267,2026-04-16,XC Bartlett,Punjab Kings,22,45.47,44.62,44.6
+1529267,2026-04-16,YS Chahal,Punjab Kings,9,49.77,54.84,33.8
+1529268,2026-04-17,A Raghuvanshi,Kolkata Knight Riders,20,49.33,49.37,74.4
+1529268,2026-04-17,AM Rahane,Kolkata Knight Riders,2,51.16,50.42,58.4
+1529268,2026-04-17,AS Roy,Kolkata Knight Riders,14,42.18,34.88,40.0
+1529268,2026-04-17,Ashok Sharma,Gujarat Titans,71,46.83,42.5,42.5
+1529268,2026-04-17,B Sai Sudharsan,Gujarat Titans,44,68.08,82.27,77.8
+1529268,2026-04-17,C Green,Kolkata Knight Riders,165,55.96,66.76,30.2
+1529268,2026-04-17,CV Varun,Kolkata Knight Riders,69,50.47,54.49,25.2
+1529268,2026-04-17,GD Phillips,Gujarat Titans,47,34.21,29.42,25.8
+1529268,2026-04-17,JC Buttler,Gujarat Titans,99,67.45,72.21,84.6
+1529268,2026-04-17,K Rabada,Gujarat Titans,119,53.49,64.95,43.4
+1529268,2026-04-17,Kartik Tyagi,Kolkata Knight Riders,38,44.19,36.36,43.4
+1529268,2026-04-17,M Prasidh Krishna,Gujarat Titans,48,55.96,53.84,87.0
+1529268,2026-04-17,M Shahrukh Khan,Gujarat Titans,7,33.74,30.54,14.4
+1529268,2026-04-17,Mohammed Siraj,Gujarat Titans,98,48.58,50.5,37.8
+1529268,2026-04-17,R Powell,Kolkata Knight Riders,57,42.18,36.68,36.2
+1529268,2026-04-17,R Tewatia,Gujarat Titans,11,33.46,36.48,23.2
+1529268,2026-04-17,RK Singh,Kolkata Knight Riders,13,45.16,42.43,35.6
+1529268,2026-04-17,Ramandeep Singh,Kolkata Knight Riders,66,33.74,26.94,25.4
+1529268,2026-04-17,Rashid Khan,Gujarat Titans,42,54.31,65.65,58.8
+1529268,2026-04-17,SP Narine,Kolkata Knight Riders,45,66.47,70.08,74.0
+1529268,2026-04-17,Shubman Gill,Gujarat Titans,164,69.42,64.67,77.0
+1529268,2026-04-17,TL Seifert,Kolkata Knight Riders,39,35.61,21.33,21.33
+1529268,2026-04-17,VG Arora,Kolkata Knight Riders,41,49.04,48.78,47.4
+1529268,2026-04-17,Washington Sundar,Gujarat Titans,21,51.42,44.91,71.4
+1529269,2026-04-18,AR Patel,Delhi Capitals,117,56.32,61.25,41.0
+1529269,2026-04-18,Auqib Nabi,Delhi Capitals,2,46.46,16.0,16.0
+1529269,2026-04-18,B Kumar,Royal Challengers Bengaluru,119,54.54,54.08,62.0
+1529269,2026-04-18,D Padikkal,Royal Challengers Bengaluru,34,52.23,51.15,67.0
+1529269,2026-04-18,DA Miller,Delhi Capitals,64,47.05,46.1,39.6
+1529269,2026-04-18,JM Sharma,Royal Challengers Bengaluru,28,44.48,44.78,24.8
+1529269,2026-04-18,JR Hazlewood,Royal Challengers Bengaluru,12,54.87,62.29,74.4
+1529269,2026-04-18,KH Pandya,Royal Challengers Bengaluru,59,51.18,55.27,54.2
+1529269,2026-04-18,KK Nair,Delhi Capitals,13,44.48,42.45,38.0
+1529269,2026-04-18,KL Rahul,Delhi Capitals,123,59.01,71.09,63.2
+1529269,2026-04-18,Kuldeep Yadav,Delhi Capitals,79,48.67,48.3,43.2
+1529269,2026-04-18,L Ngidi,Delhi Capitals,76,54.61,71.15,51.0
+1529269,2026-04-18,Mukesh Kumar,Delhi Capitals,44,48.09,49.36,47.8
+1529269,2026-04-18,P Nissanka,Delhi Capitals,13,55.93,67.25,67.25
+1529269,2026-04-18,PD Salt,Royal Challengers Bengaluru,121,60.5,72.23,64.6
+1529269,2026-04-18,R Shepherd,Royal Challengers Bengaluru,6,44.28,44.09,38.2
+1529269,2026-04-18,RM Patidar,Royal Challengers Bengaluru,18,54.66,59.09,100.8
+1529269,2026-04-18,Rasikh Salam,Royal Challengers Bengaluru,6,49.62,47.53,54.4
+1529269,2026-04-18,Sameer Rizvi,Delhi Capitals,6,52.73,39.44,90.4
+1529269,2026-04-18,Suyash Sharma,Royal Challengers Bengaluru,5,46.44,35.74,34.4
+1529269,2026-04-18,T Natarajan,Delhi Capitals,17,47.21,46.97,30.6
+1529269,2026-04-18,T Stubbs,Delhi Capitals,102,49.15,51.3,57.4
+1529269,2026-04-18,TH David,Royal Challengers Bengaluru,56,46.29,42.73,63.6
+1529269,2026-04-18,V Kohli,Royal Challengers Bengaluru,45,71.05,64.75,93.6
+1529270,2026-04-18,A Kamboj,Chennai Super Kings,135,55.1,58.56,83.0
+1529270,2026-04-18,A Mhatre,Chennai Super Kings,70,58.11,74.42,69.8
+1529270,2026-04-18,Abhishek Sharma,Sunrisers Hyderabad,125,59.5,57.06,58.6
+1529270,2026-04-18,Aniket Verma,Sunrisers Hyderabad,14,36.66,37.26,33.2
+1529270,2026-04-18,D Brevis,Chennai Super Kings,18,57.97,63.72,89.2
+1529270,2026-04-18,E Malinga,Sunrisers Hyderabad,107,51.04,62.75,43.4
+1529270,2026-04-18,Gurjapneet Singh,Chennai Super Kings,54,48.44,31.5,31.5
+1529270,2026-04-18,H Klaasen,Sunrisers Hyderabad,127,65.71,66.78,81.6
+1529270,2026-04-18,Ishan Kishan,Sunrisers Hyderabad,2,66.46,56.51,97.0
+1529270,2026-04-18,J Overton,Chennai Super Kings,123,63.77,57.86,76.8
+1529270,2026-04-18,LS Livingstone,Sunrisers Hyderabad,21,49.51,57.3,22.6
+1529270,2026-04-18,MW Short,Chennai Super Kings,61,44.75,41.14,39.6
+1529270,2026-04-18,Mukesh Choudhary,Chennai Super Kings,68,47.72,48.75,14.8
+1529270,2026-04-18,Nithish Kumar Reddy,Sunrisers Hyderabad,99,54.08,48.58,75.0
+1529270,2026-04-18,Noor Ahmad,Chennai Super Kings,20,52.3,55.67,41.8
+1529270,2026-04-18,PP Hinge,Sunrisers Hyderabad,35,55.05,162.0,162.0
+1529270,2026-04-18,RD Gaikwad,Chennai Super Kings,53,53.51,67.04,24.6
+1529270,2026-04-18,S Arora,Sunrisers Hyderabad,33,35.33,27.5,27.5
+1529270,2026-04-18,S Dube,Chennai Super Kings,37,50.39,50.6,50.4
+1529270,2026-04-18,SN Khan,Chennai Super Kings,47,45.32,28.96,60.4
+1529270,2026-04-18,SV Samson,Chennai Super Kings,25,62.89,57.44,73.0
+1529270,2026-04-18,Sakib Hussain,Sunrisers Hyderabad,47,55.05,156.0,156.0
+1529270,2026-04-18,Shivang Kumar,Sunrisers Hyderabad,65,48.0,46.75,46.75
+1529270,2026-04-18,TM Head,Sunrisers Hyderabad,45,56.54,62.81,50.0
+1529271,2026-04-19,A Raghuvanshi,Kolkata Knight Riders,22,50.96,48.32,57.4
+1529271,2026-04-19,AM Rahane,Kolkata Knight Riders,10,49.02,50.19,33.8
+1529271,2026-04-19,AS Roy,Kolkata Knight Riders,59,41.84,33.65,37.8
+1529271,2026-04-19,Brijesh Sharma,Rajasthan Royals,9,51.66,70.0,70.0
+1529271,2026-04-19,C Green,Kolkata Knight Riders,70,60.95,69.57,55.6
+1529271,2026-04-19,CV Varun,Kolkata Knight Riders,125,50.47,54.66,19.4
+1529271,2026-04-19,D Ferreira,Rajasthan Royals,25,42.18,27.0,33.0
+1529271,2026-04-19,Dhruv Jurel,Rajasthan Royals,29,53.59,43.3,84.0
+1529271,2026-04-19,JC Archer,Rajasthan Royals,63,52.6,64.0,66.0
+1529271,2026-04-19,Kartik Tyagi,Kolkata Knight Riders,115,44.19,36.42,42.8
+1529271,2026-04-19,N Burger,Rajasthan Royals,36,50.47,53.7,45.0
+1529271,2026-04-19,R Parag,Rajasthan Royals,21,55.19,44.94,36.6
+1529271,2026-04-19,R Powell,Kolkata Knight Riders,41,45.35,37.31,45.2
+1529271,2026-04-19,RA Jadeja,Rajasthan Royals,101,62.46,57.4,50.8
+1529271,2026-04-19,RK Singh,Kolkata Knight Riders,101,37.15,41.97,24.4
+1529271,2026-04-19,Ramandeep Singh,Kolkata Knight Riders,20,33.74,28.03,37.0
+1529271,2026-04-19,Ravi Bishnoi,Rajasthan Royals,35,49.51,47.67,71.2
+1529271,2026-04-19,SO Hetmyer,Rajasthan Royals,19,37.15,39.0,27.6
+1529271,2026-04-19,SP Narine,Kolkata Knight Riders,87,62.56,69.95,54.8
+1529271,2026-04-19,TL Seifert,Kolkata Knight Riders,28,34.66,25.75,25.75
+1529271,2026-04-19,V Suryavanshi,Rajasthan Royals,94,62.59,83.33,90.0
+1529271,2026-04-19,VG Arora,Kolkata Knight Riders,16,48.09,48.58,48.4
+1529271,2026-04-19,YBK Jaiswal,Rajasthan Royals,77,68.02,70.39,78.0
+1529272,2026-04-19,A Badoni,Lucknow Super Giants,73,46.56,38.84,44.2
+1529272,2026-04-19,AK Markram,Lucknow Super Giants,94,54.73,55.81,55.2
+1529272,2026-04-19,Arshdeep Singh,Punjab Kings,40,49.52,51.22,48.6
+1529272,2026-04-19,Avesh Khan,Lucknow Super Giants,3,50.97,52.11,53.0
+1529272,2026-04-19,C Connolly,Punjab Kings,183,51.6,57.6,57.6
+1529272,2026-04-19,Himmat Singh,Lucknow Super Giants,5,35.61,6.67,6.67
+1529272,2026-04-19,M Jansen,Punjab Kings,71,49.6,52.39,36.2
+1529272,2026-04-19,M Siddharth,Lucknow Super Giants,70,49.34,36.43,41.0
+1529272,2026-04-19,MD Choudhary,Lucknow Super Giants,35,52.68,53.4,53.4
+1529272,2026-04-19,MP Stoinis,Punjab Kings,71,33.56,51.55,12.0
+1529272,2026-04-19,MR Marsh,Lucknow Super Giants,90,64.0,70.97,44.6
+1529272,2026-04-19,Mohammed Shami,Lucknow Super Giants,44,51.33,52.97,47.2
+1529272,2026-04-19,Mohsin Khan,Lucknow Super Giants,41,49.35,52.08,43.8
+1529272,2026-04-19,N Pooran,Lucknow Super Giants,37,50.18,54.87,18.4
+1529272,2026-04-19,N Wadhera,Punjab Kings,27,37.15,39.78,19.2
+1529272,2026-04-19,P Simran Singh,Punjab Kings,10,61.04,58.18,91.8
+1529272,2026-04-19,Prince Yadav,Lucknow Super Giants,76,51.57,53.27,74.8
+1529272,2026-04-19,Priyansh Arya,Punjab Kings,185,58.53,66.95,63.2
+1529272,2026-04-19,RR Pant,Lucknow Super Giants,85,56.54,62.78,48.0
+1529272,2026-04-19,SS Iyer,Punjab Kings,17,63.21,57.22,83.4
+1529272,2026-04-19,Shashank Singh,Punjab Kings,37,44.48,40.6,36.4
+1529272,2026-04-19,Vijaykumar Vyshak,Punjab Kings,43,44.04,43.95,40.0
+1529272,2026-04-19,XC Bartlett,Punjab Kings,20,46.83,42.11,44.4
+1529272,2026-04-19,YS Chahal,Punjab Kings,39,47.74,54.58,28.2
+1529273,2026-04-20,AM Ghazanfar,Mumbai Indians,84,48.45,50.0,50.0
+1529273,2026-04-20,Ashok Sharma,Gujarat Titans,7,48.0,48.2,48.2
+1529273,2026-04-20,Ashwani Kumar,Mumbai Indians,148,50.54,61.0,45.6
+1529273,2026-04-20,B Sai Sudharsan,Gujarat Titans,2,66.67,81.42,57.4
+1529273,2026-04-20,GD Phillips,Gujarat Titans,18,36.66,30.77,34.2
+1529273,2026-04-20,HH Pandya,Mumbai Indians,63,63.92,60.05,66.8
+1529273,2026-04-20,JC Buttler,Gujarat Titans,13,69.15,72.42,101.0
+1529273,2026-04-20,JJ Bumrah,Mumbai Indians,49,50.64,58.46,15.8
+1529273,2026-04-20,K Rabada,Gujarat Titans,160,56.35,65.56,65.2
+1529273,2026-04-20,M Prasidh Krishna,Gujarat Titans,32,54.98,53.76,83.6
+1529273,2026-04-20,M Shahrukh Khan,Gujarat Titans,33,33.74,30.15,11.2
+1529273,2026-04-20,MJ Santner,Mumbai Indians,83,48.56,48.21,50.0
+1529273,2026-04-20,Mohammed Siraj,Gujarat Titans,45,48.58,50.92,49.2
+1529273,2026-04-20,Naman Dhir,Mumbai Indians,113,46.36,43.21,46.2
+1529273,2026-04-20,Q de Kock,Mumbai Indians,47,61.35,64.16,66.2
+1529273,2026-04-20,R Tewatia,Gujarat Titans,16,33.46,36.26,19.0
+1529273,2026-04-20,Rashid Khan,Gujarat Titans,13,53.66,65.48,61.4
+1529273,2026-04-20,SA Yadav,Mumbai Indians,31,59.98,54.58,42.0
+1529273,2026-04-20,SE Rutherford,Mumbai Indians,5,47.7,40.18,46.0
+1529273,2026-04-20,Shubman Gill,Gujarat Titans,30,69.02,65.48,102.8
+1529273,2026-04-20,Tilak Varma,Mumbai Indians,201,49.01,56.27,29.0
+1529273,2026-04-20,Washington Sundar,Gujarat Titans,59,51.84,44.58,53.6
+1529274,2026-04-21,AR Patel,Delhi Capitals,33,58.08,61.58,54.0
+1529274,2026-04-21,Abhishek Sharma,Sunrisers Hyderabad,277,59.66,57.88,80.2
+1529274,2026-04-21,Aniket Verma,Sunrisers Hyderabad,12,33.74,36.1,17.4
+1529274,2026-04-21,Ashutosh Sharma,Delhi Capitals,28,33.74,36.24,32.8
+1529274,2026-04-21,DA Miller,Delhi Capitals,2,48.45,46.22,46.6
+1529274,2026-04-21,E Malinga,Sunrisers Hyderabad,150,53.3,66.15,64.6
+1529274,2026-04-21,H Klaasen,Sunrisers Hyderabad,81,68.05,67.87,92.8
+1529274,2026-04-21,Harsh Dubey,Sunrisers Hyderabad,105,51.52,54.62,48.2
+1529274,2026-04-21,Ishan Kishan,Sunrisers Hyderabad,53,65.1,56.07,64.6
+1529274,2026-04-21,KL Rahul,Delhi Capitals,71,60.81,71.43,72.4
+1529274,2026-04-21,Kuldeep Yadav,Delhi Capitals,1,48.3,48.6,44.8
+1529274,2026-04-21,L Ngidi,Delhi Capitals,7,57.22,71.38,59.8
+1529274,2026-04-21,Mukesh Kumar,Delhi Capitals,4,48.09,49.22,49.2
+1529274,2026-04-21,N Rana,Delhi Capitals,134,46.67,52.2,21.0
+1529274,2026-04-21,Nithish Kumar Reddy,Sunrisers Hyderabad,11,63.66,50.06,92.8
+1529274,2026-04-21,P Nissanka,Delhi Capitals,18,52.87,56.4,56.4
+1529274,2026-04-21,S Arora,Sunrisers Hyderabad,4,37.12,28.6,28.6
+1529274,2026-04-21,Sakib Hussain,Sunrisers Hyderabad,50,54.58,101.5,101.5
+1529274,2026-04-21,Sameer Rizvi,Delhi Capitals,79,45.11,37.68,66.4
+1529274,2026-04-21,Shivang Kumar,Sunrisers Hyderabad,0,49.37,50.4,50.4
+1529274,2026-04-21,T Natarajan,Delhi Capitals,5,46.14,46.54,34.2
+1529274,2026-04-21,T Stubbs,Delhi Capitals,57,52.11,52.63,63.8
+1529274,2026-04-21,TM Head,Sunrisers Hyderabad,67,56.65,62.41,54.4
+1529275,2026-04-22,A Badoni,Lucknow Super Giants,2,50.5,39.39,58.4
+1529275,2026-04-22,AK Markram,Lucknow Super Giants,2,58.33,56.41,68.6
+1529275,2026-04-22,Brijesh Sharma,Rajasthan Royals,81,47.91,49.67,49.67
+1529275,2026-04-22,D Ferreira,Rajasthan Royals,40,36.66,26.75,37.0
+1529275,2026-04-22,DS Rathi,Lucknow Super Giants,21,50.23,44.06,31.0
+1529275,2026-04-22,Dhruv Jurel,Rajasthan Royals,30,56.07,43.0,77.8
+1529275,2026-04-22,Himmat Singh,Lucknow Super Giants,25,34.38,6.25,6.25
+1529275,2026-04-22,JC Archer,Rajasthan Royals,139,55.74,63.98,59.6
+1529275,2026-04-22,MD Choudhary,Lucknow Super Giants,17,50.09,50.33,55.2
+1529275,2026-04-22,MP Yadav,Lucknow Super Giants,13,52.06,68.33,59.6
+1529275,2026-04-22,MR Marsh,Lucknow Super Giants,105,65.8,71.28,48.8
+1529275,2026-04-22,Mohammed Shami,Lucknow Super Giants,91,50.24,52.9,46.2
+1529275,2026-04-22,Mohsin Khan,Lucknow Super Giants,99,49.35,51.65,35.6
+1529275,2026-04-22,N Burger,Rajasthan Royals,81,48.98,52.09,34.6
+1529275,2026-04-22,N Pooran,Lucknow Super Giants,46,50.64,54.69,22.6
+1529275,2026-04-22,Prince Yadav,Lucknow Super Giants,85,53.65,55.17,73.2
+1529275,2026-04-22,R Parag,Rajasthan Royals,54,44.48,44.67,35.2
+1529275,2026-04-22,RA Jadeja,Rajasthan Royals,106,63.19,57.56,54.0
+1529275,2026-04-22,RR Pant,Lucknow Super Giants,18,56.65,62.95,60.4
+1529275,2026-04-22,Ravi Bishnoi,Rajasthan Royals,48,48.2,47.52,65.8
+1529275,2026-04-22,SB Dubey,Rajasthan Royals,41,34.21,25.31,28.0
+1529275,2026-04-22,SO Hetmyer,Rajasthan Royals,40,34.22,38.78,24.6
+1529275,2026-04-22,V Suryavanshi,Rajasthan Royals,20,58.68,84.15,85.6
+1529275,2026-04-22,YBK Jaiswal,Rajasthan Royals,48,64.03,70.49,79.0
+1529276,2026-04-23,A Kamboj,Chennai Super Kings,60,59.78,63.06,92.2
+1529276,2026-04-23,AJ Hosein,Chennai Super Kings,182,46.83,42.33,42.33
+1529276,2026-04-23,AM Ghazanfar,Mumbai Indians,81,51.87,58.5,58.5
+1529276,2026-04-23,Ashwani Kumar,Mumbai Indians,73,52.62,71.88,69.4
+1529276,2026-04-23,D Brevis,Chennai Super Kings,55,58.54,61.32,69.2
+1529276,2026-04-23,DV Malewar,Mumbai Indians,2,35.61,6.0,6.0
+1529276,2026-04-23,Gurjapneet Singh,Chennai Super Kings,54,45.83,39.0,39.0
+1529276,2026-04-23,HH Pandya,Mumbai Indians,3,63.73,60.07,62.8
+1529276,2026-04-23,J Overton,Chennai Super Kings,70,61.75,66.0,99.4
+1529276,2026-04-23,JJ Bumrah,Mumbai Indians,54,50.47,58.4,24.0
+1529276,2026-04-23,Kartik Sharma,Chennai Super Kings,34,35.61,16.33,16.33
+1529276,2026-04-23,Krish Bhagat,Mumbai Indians,4,46.46,22.0,22.0
+1529276,2026-04-23,MJ Santner,Mumbai Indians,56,49.23,49.24,51.0
+1529276,2026-04-23,Mukesh Choudhary,Chennai Super Kings,61,48.0,49.88,26.6
+1529276,2026-04-23,Naman Dhir,Mumbai Indians,10,49.23,45.62,66.2
+1529276,2026-04-23,Noor Ahmad,Chennai Super Kings,75,53.08,54.84,44.8
+1529276,2026-04-23,Q de Kock,Mumbai Indians,15,56.89,64.02,69.4
+1529276,2026-04-23,RD Gaikwad,Chennai Super Kings,48,54.19,66.86,33.2
+1529276,2026-04-23,S Dube,Chennai Super Kings,9,50.48,50.44,54.6
+1529276,2026-04-23,SA Yadav,Mumbai Indians,64,59.96,54.44,41.8
+1529276,2026-04-23,SE Rutherford,Mumbai Indians,2,46.1,38.97,44.6
+1529276,2026-04-23,SN Khan,Chennai Super Kings,38,45.32,29.29,60.8
+1529276,2026-04-23,SN Thakur,Mumbai Indians,6,48.2,49.96,41.8
+1529276,2026-04-23,SV Samson,Chennai Super Kings,219,55.44,57.26,75.2
+1529276,2026-04-23,Tilak Varma,Mumbai Indians,73,54.53,58.68,57.6
+1529277,2026-04-24,B Kumar,Royal Challengers Bengaluru,40,57.75,54.41,77.2
+1529277,2026-04-24,B Sai Sudharsan,Gujarat Titans,200,58.98,79.7,52.8
+1529277,2026-04-24,D Padikkal,Royal Challengers Bengaluru,125,49.97,50.94,42.0
+1529277,2026-04-24,JC Buttler,Gujarat Titans,51,62.22,71.95,88.0
+1529277,2026-04-24,JG Bethell,Royal Challengers Bengaluru,32,64.48,74.5,74.5
+1529277,2026-04-24,JM Sharma,Royal Challengers Bengaluru,24,43.08,44.51,28.4
+1529277,2026-04-24,JO Holder,Gujarat Titans,95,51.2,59.8,17.6
+1529277,2026-04-24,JR Hazlewood,Royal Challengers Bengaluru,59,54.67,61.1,58.8
+1529277,2026-04-24,K Rabada,Gujarat Titans,7,60.77,66.61,89.8
+1529277,2026-04-24,KH Pandya,Royal Challengers Bengaluru,49,53.91,55.29,66.2
+1529277,2026-04-24,M Prasidh Krishna,Gujarat Titans,-1,54.09,53.46,66.6
+1529277,2026-04-24,M Shahrukh Khan,Gujarat Titans,12,33.74,30.2,16.2
+1529277,2026-04-24,MJ Suthar,Gujarat Titans,46,45.95,3.0,3.0
+1529277,2026-04-24,Mohammed Siraj,Gujarat Titans,43,50.77,50.87,56.2
+1529277,2026-04-24,R Shepherd,Royal Challengers Bengaluru,4,42.87,42.5,20.0
+1529277,2026-04-24,R Tewatia,Gujarat Titans,4,33.46,36.08,18.4
+1529277,2026-04-24,RM Patidar,Royal Challengers Bengaluru,18,55.87,58.23,90.2
+1529277,2026-04-24,Rashid Khan,Gujarat Titans,73,54.75,65.11,53.6
+1529277,2026-04-24,Rasikh Salam,Royal Challengers Bengaluru,7,49.52,44.94,54.2
+1529277,2026-04-24,Shubman Gill,Gujarat Titans,56,67.02,65.2,107.8
+1529277,2026-04-24,Suyash Sharma,Royal Challengers Bengaluru,39,46.26,34.78,33.8
+1529277,2026-04-24,TH David,Royal Challengers Bengaluru,20,46.29,42.96,68.0
+1529277,2026-04-24,V Kohli,Royal Challengers Bengaluru,159,69.34,64.67,73.6
+1529277,2026-04-24,Washington Sundar,Gujarat Titans,45,49.02,44.78,50.6
+1529278,2026-04-25,AR Patel,Delhi Capitals,37,56.93,61.41,50.0
+1529278,2026-04-25,Arshdeep Singh,Punjab Kings,31,49.25,51.09,51.2
+1529278,2026-04-25,Auqib Nabi,Delhi Capitals,2,46.3,9.0,9.0
+1529278,2026-04-25,C Connolly,Punjab Kings,35,56.04,78.5,65.0
+1529278,2026-04-25,DA Miller,Delhi Capitals,7,47.47,45.92,44.6
+1529278,2026-04-25,KL Rahul,Delhi Capitals,296,62.79,71.43,84.6
+1529278,2026-04-25,Kuldeep Yadav,Delhi Capitals,84,46.62,48.14,27.4
+1529278,2026-04-25,L Ngidi,Delhi Capitals,4,55.92,68.45,38.2
+1529278,2026-04-25,M Jansen,Punjab Kings,7,49.82,52.83,36.6
+1529278,2026-04-25,MP Stoinis,Punjab Kings,6,39.65,51.72,25.8
+1529278,2026-04-25,Mukesh Kumar,Delhi Capitals,-1,48.74,48.03,44.6
+1529278,2026-04-25,N Rana,Delhi Capitals,181,51.96,52.87,45.4
+1529278,2026-04-25,N Wadhera,Punjab Kings,55,37.15,39.48,19.6
+1529278,2026-04-25,P Nissanka,Delhi Capitals,23,48.67,50.0,59.0
+1529278,2026-04-25,P Simran Singh,Punjab Kings,172,61.98,57.34,78.4
+1529278,2026-04-25,Priyansh Arya,Punjab Kings,95,60.68,72.09,89.8
+1529278,2026-04-25,SS Iyer,Punjab Kings,151,59.65,56.93,77.6
+1529278,2026-04-25,Sameer Rizvi,Delhi Capitals,12,51.45,39.75,56.6
+1529278,2026-04-25,Shashank Singh,Punjab Kings,43,44.48,40.52,42.2
+1529278,2026-04-25,T Natarajan,Delhi Capitals,3,44.26,45.94,14.0
+1529278,2026-04-25,T Stubbs,Delhi Capitals,4,52.98,52.74,59.0
+1529278,2026-04-25,V Nigam,Delhi Capitals,33,48.65,51.18,43.0
+1529278,2026-04-25,Vijaykumar Vyshak,Punjab Kings,2,44.04,43.91,27.4
+1529278,2026-04-25,XC Bartlett,Punjab Kings,29,47.3,39.9,40.8
+1529278,2026-04-25,YS Chahal,Punjab Kings,5,47.74,54.5,21.0
+1529279,2026-04-25,Abhishek Sharma,Sunrisers Hyderabad,125,70.25,60.49,115.0
+1529279,2026-04-25,Aniket Verma,Sunrisers Hyderabad,13,33.74,34.95,17.2
+1529279,2026-04-25,Brijesh Sharma,Rajasthan Royals,78,50.15,57.5,57.5
+1529279,2026-04-25,D Ferreira,Rajasthan Royals,116,43.74,28.22,44.0
+1529279,2026-04-25,Dhruv Jurel,Rajasthan Royals,111,49.48,42.73,51.6
+1529279,2026-04-25,E Malinga,Sunrisers Hyderabad,75,58.78,72.14,75.0
+1529279,2026-04-25,H Klaasen,Sunrisers Hyderabad,71,70.11,68.11,91.4
+1529279,2026-04-25,Ishan Kishan,Sunrisers Hyderabad,154,60.49,56.05,67.6
+1529279,2026-04-25,JC Archer,Rajasthan Royals,87,57.37,65.25,81.2
+1529279,2026-04-25,N Burger,Rajasthan Royals,7,50.47,54.5,42.6
+1529279,2026-04-25,Nithish Kumar Reddy,Sunrisers Hyderabad,116,52.5,48.94,65.8
+1529279,2026-04-25,PJ Cummins,Sunrisers Hyderabad,56,57.51,65.54,70.8
+1529279,2026-04-25,PP Hinge,Sunrisers Hyderabad,37,55.15,98.5,98.5
+1529279,2026-04-25,R Parag,Rajasthan Royals,11,44.48,44.78,35.8
+1529279,2026-04-25,RA Jadeja,Rajasthan Royals,14,63.1,57.75,70.4
+1529279,2026-04-25,Ravi Bishnoi,Rajasthan Royals,13,48.2,47.52,47.6
+1529279,2026-04-25,S Arora,Sunrisers Hyderabad,18,34.21,24.5,25.6
+1529279,2026-04-25,SO Hetmyer,Rajasthan Royals,19,37.15,38.79,30.6
+1529279,2026-04-25,Sakib Hussain,Sunrisers Hyderabad,42,55.31,84.33,84.33
+1529279,2026-04-25,Shivang Kumar,Sunrisers Hyderabad,1,46.83,42.0,45.6
+1529279,2026-04-25,TM Head,Sunrisers Hyderabad,16,56.06,62.51,47.4
+1529279,2026-04-25,TU Deshpande,Rajasthan Royals,3,48.2,47.94,59.8
+1529279,2026-04-25,V Suryavanshi,Rajasthan Royals,221,66.48,79.57,75.4
+1529279,2026-04-25,YBK Jaiswal,Rajasthan Royals,22,66.82,70.18,66.0
+1529280,2026-04-26,A Kamboj,Chennai Super Kings,18,60.44,62.89,90.4
+1529280,2026-04-26,AJ Hosein,Chennai Super Kings,34,55.05,77.25,77.25
+1529280,2026-04-26,Arshad Khan,Gujarat Titans,83,45.1,42.89,42.8
+1529280,2026-04-26,B Sai Sudharsan,Gujarat Titans,167,63.91,82.26,64.2
+1529280,2026-04-26,D Brevis,Chennai Super Kings,14,59.88,61.0,62.6
+1529280,2026-04-26,Gurjapneet Singh,Chennai Super Kings,1,45.1,42.75,42.75
+1529280,2026-04-26,J Overton,Chennai Super Kings,36,62.43,66.44,99.0
+1529280,2026-04-26,JC Buttler,Gujarat Titans,87,61.01,71.79,84.6
+1529280,2026-04-26,JO Holder,Gujarat Titans,38,52.78,60.55,36.6
+1529280,2026-04-26,K Rabada,Gujarat Titans,115,56.8,65.96,66.8
+1529280,2026-04-26,Kartik Sharma,Chennai Super Kings,31,34.38,20.75,20.75
+1529280,2026-04-26,M Shahrukh Khan,Gujarat Titans,12,33.74,29.9,13.6
+1529280,2026-04-26,MJ Suthar,Gujarat Titans,43,46.46,24.5,24.5
+1529280,2026-04-26,Mohammed Siraj,Gujarat Titans,52,49.06,50.8,55.0
+1529280,2026-04-26,Noor Ahmad,Chennai Super Kings,40,53.78,55.3,56.2
+1529280,2026-04-26,RD Gaikwad,Chennai Super Kings,134,52.65,66.62,32.8
+1529280,2026-04-26,Rashid Khan,Gujarat Titans,5,53.03,65.17,53.0
+1529280,2026-04-26,S Dube,Chennai Super Kings,46,48.83,49.95,39.8
+1529280,2026-04-26,SN Khan,Chennai Super Kings,2,45.55,29.44,52.0
+1529280,2026-04-26,SV Samson,Chennai Super Kings,35,66.7,58.15,116.0
+1529280,2026-04-26,Shubman Gill,Gujarat Titans,73,65.08,65.12,101.2
+1529280,2026-04-26,Urvil Patel,Chennai Super Kings,12,54.64,56.67,56.67
+1529280,2026-04-26,Washington Sundar,Gujarat Titans,5,48.06,44.78,57.2
+1529281,2026-04-26,A Badoni,Lucknow Super Giants,48,46.56,38.79,54.8
+1529281,2026-04-26,A Raghuvanshi,Kolkata Knight Riders,17,48.85,47.41,40.6
+1529281,2026-04-26,AK Markram,Lucknow Super Giants,71,56.2,55.56,48.8
+1529281,2026-04-26,AM Rahane,Kolkata Knight Riders,18,47.13,49.99,31.8
+1529281,2026-04-26,AS Roy,Kolkata Knight Riders,43,42.18,35.06,42.4
+1529281,2026-04-26,C Green,Kolkata Knight Riders,102,59.49,69.58,66.8
+1529281,2026-04-26,CV Varun,Kolkata Knight Riders,74,52.12,55.45,44.4
+1529281,2026-04-26,DS Rathi,Lucknow Super Giants,8,50.23,42.78,31.8
+1529281,2026-04-26,GF Linde,Lucknow Super Giants,54,46.46,28.5,28.5
+1529281,2026-04-26,Himmat Singh,Lucknow Super Giants,43,34.38,10.0,10.0
+1529281,2026-04-26,Kartik Tyagi,Kolkata Knight Riders,43,46.31,39.33,56.8
+1529281,2026-04-26,MD Choudhary,Lucknow Super Giants,13,46.56,45.57,57.4
+1529281,2026-04-26,MR Marsh,Lucknow Super Giants,14,65.76,71.82,64.6
+1529281,2026-04-26,Mohammed Shami,Lucknow Super Giants,33,52.34,53.2,46.8
+1529281,2026-04-26,Mohsin Khan,Lucknow Super Giants,196,55.15,53.41,55.0
+1529281,2026-04-26,N Pooran,Lucknow Super Giants,19,52.83,54.6,30.8
+1529281,2026-04-26,Prince Yadav,Lucknow Super Giants,16,53.84,57.46,70.4
+1529281,2026-04-26,R Powell,Kolkata Knight Riders,13,45.35,37.42,50.8
+1529281,2026-04-26,RK Singh,Kolkata Knight Riders,197,44.48,42.88,28.0
+1529281,2026-04-26,RR Pant,Lucknow Super Giants,88,55.48,62.61,34.8
+1529281,2026-04-26,Ramandeep Singh,Kolkata Knight Riders,6,33.74,27.81,35.8
+1529281,2026-04-26,SP Narine,Kolkata Knight Riders,57,63.17,70.04,64.6
+1529281,2026-04-26,TL Seifert,Kolkata Knight Riders,10,34.66,26.2,26.2
+1529281,2026-04-26,VG Arora,Kolkata Knight Riders,77,48.0,47.74,36.0
+1529282,2026-04-27,AR Patel,Delhi Capitals,3,56.54,61.26,46.6
+1529282,2026-04-27,Abishek Porel,Delhi Capitals,50,44.28,44.59,26.8
+1529282,2026-04-27,B Kumar,Royal Challengers Bengaluru,127,58.56,54.34,63.8
+1529282,2026-04-27,D Padikkal,Royal Challengers Bengaluru,94,50.15,51.85,43.8
+1529282,2026-04-27,DA Miller,Delhi Capitals,35,38.18,45.66,37.8
+1529282,2026-04-27,JG Bethell,Royal Challengers Bengaluru,46,54.78,60.33,60.33
+1529282,2026-04-27,JM Sharma,Royal Challengers Bengaluru,40,43.08,44.18,28.4
+1529282,2026-04-27,JR Hazlewood,Royal Challengers Bengaluru,161,56.95,61.05,48.6
+1529282,2026-04-27,KA Jamieson,Delhi Capitals,56,50.64,54.85,46.6
+1529282,2026-04-27,KH Pandya,Royal Challengers Bengaluru,52,57.4,55.25,62.6
+1529282,2026-04-27,KL Rahul,Delhi Capitals,5,70.11,72.9,142.8
+1529282,2026-04-27,Kuldeep Yadav,Delhi Capitals,1,48.3,48.48,43.0
+1529282,2026-04-27,N Rana,Delhi Capitals,5,58.48,53.91,77.4
+1529282,2026-04-27,PVD Chameera,Delhi Capitals,9,40.17,35.75,19.0
+1529282,2026-04-27,R Shepherd,Royal Challengers Bengaluru,5,37.15,40.96,20.0
+1529282,2026-04-27,RM Patidar,Royal Challengers Bengaluru,4,52.05,57.41,70.2
+1529282,2026-04-27,Rasikh Salam,Royal Challengers Bengaluru,35,46.83,42.71,46.2
+1529282,2026-04-27,Sameer Rizvi,Delhi Capitals,2,43.79,38.43,22.6
+1529282,2026-04-27,Suyash Sharma,Royal Challengers Bengaluru,80,46.77,34.91,33.6
+1529282,2026-04-27,T Natarajan,Delhi Capitals,13,44.26,45.34,7.0
+1529282,2026-04-27,T Stubbs,Delhi Capitals,13,49.36,51.52,56.8
+1529282,2026-04-27,TH David,Royal Challengers Bengaluru,4,45.1,42.56,42.4
+1529282,2026-04-27,V Kohli,Royal Challengers Bengaluru,47,72.66,65.02,93.0
+1529283,2026-04-28,Arshdeep Singh,Punjab Kings,34,48.58,50.87,55.2
+1529283,2026-04-28,Brijesh Sharma,Rajasthan Royals,9,52.53,61.6,61.6
+1529283,2026-04-28,C Connolly,Punjab Kings,70,62.02,72.29,57.6
+1529283,2026-04-28,D Ferreira,Rajasthan Royals,120,45.11,37.0,66.4
+1529283,2026-04-28,Dhruv Jurel,Rajasthan Royals,34,53.39,44.12,69.4
+1529283,2026-04-28,Harpreet Brar,Punjab Kings,14,47.04,44.59,57.4
+1529283,2026-04-28,JC Archer,Rajasthan Royals,42,57.68,65.62,87.2
+1529283,2026-04-28,LH Ferguson,Punjab Kings,5,48.58,50.0,55.0
+1529283,2026-04-28,M Jansen,Punjab Kings,10,49.56,51.77,27.8
+1529283,2026-04-28,MD Shanaka,Rajasthan Royals,4,35.61,22.0,22.0
+1529283,2026-04-28,MP Stoinis,Punjab Kings,132,33.56,51.32,22.6
+1529283,2026-04-28,N Burger,Rajasthan Royals,40,48.37,50.85,30.4
+1529283,2026-04-28,N Wadhera,Punjab Kings,4,42.88,39.84,29.2
+1529283,2026-04-28,P Simran Singh,Punjab Kings,103,64.32,59.29,95.0
+1529283,2026-04-28,Priyansh Arya,Punjab Kings,69,66.94,73.04,105.4
+1529283,2026-04-28,R Parag,Rajasthan Royals,71,44.48,44.41,28.8
+1529283,2026-04-28,RA Jadeja,Rajasthan Royals,7,60.24,57.58,72.4
+1529283,2026-04-28,SB Dubey,Rajasthan Royals,69,33.74,26.43,33.2
+1529283,2026-04-28,SS Iyer,Punjab Kings,56,63.47,57.6,87.4
+1529283,2026-04-28,Suryansh Shedge,Punjab Kings,23,34.38,6.0,6.0
+1529283,2026-04-28,V Suryavanshi,Rajasthan Royals,99,64.0,89.0,102.2
+1529283,2026-04-28,YBK Jaiswal,Rajasthan Royals,103,61.75,69.53,36.2
+1529283,2026-04-28,YS Chahal,Punjab Kings,105,46.28,54.23,12.4
+1529283,2026-04-28,Yash Raj Punja,Rajasthan Royals,68,52.89,54.0,54.0
+1529284,2026-04-29,AM Ghazanfar,Mumbai Indians,71,52.14,63.0,63.0
+1529284,2026-04-29,Abhishek Sharma,Sunrisers Hyderabad,101,63.48,61.25,139.6
+1529284,2026-04-29,Aniket Verma,Sunrisers Hyderabad,4,33.74,33.95,18.6
+1529284,2026-04-29,Ashwani Kumar,Mumbai Indians,-2,51.63,72.0,68.0
+1529284,2026-04-29,E Malinga,Sunrisers Hyderabad,40,56.33,72.33,81.4
+1529284,2026-04-29,H Klaasen,Sunrisers Hyderabad,151,68.85,68.16,83.6
+1529284,2026-04-29,HH Pandya,Mumbai Indians,100,56.68,59.71,48.0
+1529284,2026-04-29,Harsh Dubey,Sunrisers Hyderabad,10,54.08,60.22,60.2
+1529284,2026-04-29,Ishan Kishan,Sunrisers Hyderabad,10,66.07,56.82,92.6
+1529284,2026-04-29,JJ Bumrah,Mumbai Indians,4,51.52,58.37,28.2
+1529284,2026-04-29,Naman Dhir,Mumbai Indians,38,46.12,44.43,57.8
+1529284,2026-04-29,Nithish Kumar Reddy,Sunrisers Hyderabad,63,54.62,50.81,64.4
+1529284,2026-04-29,PJ Cummins,Sunrisers Hyderabad,9,58.02,65.41,67.4
+1529284,2026-04-29,PP Hinge,Sunrisers Hyderabad,63,55.07,78.0,78.0
+1529284,2026-04-29,R Minz,Mumbai Indians,5,35.61,7.0,7.0
+1529284,2026-04-29,RD Rickelton,Mumbai Indians,237,62.19,67.63,59.8
+1529284,2026-04-29,S Arora,Sunrisers Hyderabad,70,34.21,23.57,28.8
+1529284,2026-04-29,SA Yadav,Mumbai Indians,21,58.8,54.5,36.8
+1529284,2026-04-29,SN Thakur,Mumbai Indians,4,45.36,49.57,22.0
+1529284,2026-04-29,Sakib Hussain,Sunrisers Hyderabad,32,54.55,73.75,73.75
+1529284,2026-04-29,TA Boult,Mumbai Indians,48,50.47,57.02,34.4
+1529284,2026-04-29,TM Head,Sunrisers Hyderabad,162,53.17,61.5,47.6
+1529284,2026-04-29,Tilak Varma,Mumbai Indians,17,53.45,58.92,70.2
+1529284,2026-04-29,WG Jacks,Mumbai Indians,107,58.05,62.29,73.4
+1529285,2026-04-30,Arshad Khan,Gujarat Titans,111,45.1,45.0,50.6
+1529285,2026-04-30,B Kumar,Royal Challengers Bengaluru,142,54.42,54.71,84.0
+1529285,2026-04-30,B Sai Sudharsan,Gujarat Titans,30,68.58,84.02,88.8
+1529285,2026-04-30,D Padikkal,Royal Challengers Bengaluru,92,54.8,52.37,56.6
+1529285,2026-04-30,JC Buttler,Gujarat Titans,99,63.85,71.91,75.6
+1529285,2026-04-30,JG Bethell,Royal Challengers Bengaluru,13,52.87,56.75,56.75
+1529285,2026-04-30,JM Sharma,Royal Challengers Bengaluru,13,43.08,44.11,33.0
+1529285,2026-04-30,JO Holder,Gujarat Titans,118,52.96,60.08,36.0
+1529285,2026-04-30,JR Hazlewood,Royal Challengers Bengaluru,11,55.61,63.32,73.8
+1529285,2026-04-30,K Rabada,Gujarat Titans,42,58.58,66.49,87.2
+1529285,2026-04-30,KH Pandya,Royal Challengers Bengaluru,12,52.9,55.23,57.0
+1529285,2026-04-30,M Shahrukh Khan,Gujarat Titans,16,33.46,29.62,15.2
+1529285,2026-04-30,MJ Suthar,Gujarat Titans,4,45.6,30.67,30.67
+1529285,2026-04-30,Mohammed Siraj,Gujarat Titans,46,49.06,50.81,58.2
+1529285,2026-04-30,R Shepherd,Royal Challengers Bengaluru,111,34.22,39.58,11.8
+1529285,2026-04-30,R Tewatia,Gujarat Titans,55,33.46,35.8,14.0
+1529285,2026-04-30,RM Patidar,Royal Challengers Bengaluru,37,50.51,56.34,47.2
+1529285,2026-04-30,Rashid Khan,Gujarat Titans,120,51.33,64.75,29.6
+1529285,2026-04-30,Shubman Gill,Gujarat Titans,97,67.0,65.18,87.8
+1529285,2026-04-30,Suyash Sharma,Royal Challengers Bengaluru,35,49.34,36.24,40.2
+1529285,2026-04-30,TH David,Royal Challengers Bengaluru,19,44.48,41.9,38.0
+1529285,2026-04-30,V Kohli,Royal Challengers Bengaluru,76,71.05,64.95,86.0
+1529285,2026-04-30,VR Iyer,Royal Challengers Bengaluru,20,48.98,51.94,21.6
+1529285,2026-04-30,Washington Sundar,Gujarat Titans,22,44.48,44.24,36.2
+1529286,2026-05-01,AR Patel,Delhi Capitals,48,51.93,60.92,46.0
+1529286,2026-05-01,Ashutosh Sharma,Delhi Capitals,69,33.74,35.92,22.6
+1529286,2026-05-01,Brijesh Sharma,Rajasthan Royals,3,49.62,52.83,52.2
+1529286,2026-05-01,D Ferreira,Rajasthan Royals,113,55.16,44.55,88.0
+1529286,2026-05-01,Dhruv Jurel,Rajasthan Royals,82,50.91,43.92,44.0
+1529286,2026-05-01,JC Archer,Rajasthan Royals,40,59.4,65.23,82.0
+1529286,2026-05-01,KA Jamieson,Delhi Capitals,43,52.46,54.93,56.4
+1529286,2026-05-01,KL Rahul,Delhi Capitals,151,66.0,72.45,107.4
+1529286,2026-05-01,Kuldeep Yadav,Delhi Capitals,6,45.63,48.04,34.0
+1529286,2026-05-01,MA Starc,Delhi Capitals,116,50.66,63.37,40.0
+1529286,2026-05-01,N Burger,Rajasthan Royals,5,48.37,50.07,36.6
+1529286,2026-05-01,N Rana,Delhi Capitals,71,53.82,53.52,71.8
+1529286,2026-05-01,P Nissanka,Delhi Capitals,122,48.67,46.14,46.8
+1529286,2026-05-01,R Parag,Rajasthan Royals,174,46.65,44.7,41.6
+1529286,2026-05-01,RA Jadeja,Rajasthan Royals,75,65.53,57.39,60.6
+1529286,2026-05-01,Ravi Bishnoi,Rajasthan Royals,0,47.68,47.12,36.6
+1529286,2026-05-01,SB Dubey,Rajasthan Royals,14,38.5,29.27,41.8
+1529286,2026-05-01,Sameer Rizvi,Delhi Capitals,4,46.72,36.77,22.6
+1529286,2026-05-01,T Natarajan,Delhi Capitals,34,42.3,44.89,8.0
+1529286,2026-05-01,T Stubbs,Delhi Capitals,44,49.36,50.59,57.2
+1529286,2026-05-01,TU Deshpande,Rajasthan Royals,41,48.2,47.04,45.8
+1529286,2026-05-01,V Suryavanshi,Rajasthan Royals,12,62.8,89.62,87.2
+1529286,2026-05-01,YBK Jaiswal,Rajasthan Royals,16,66.95,69.97,51.0
+1529287,2026-05-02,A Kamboj,Chennai Super Kings,118,60.94,60.53,80.6
+1529287,2026-05-02,AM Ghazanfar,Mumbai Indians,49,51.93,64.33,76.4
+1529287,2026-05-02,D Brevis,Chennai Super Kings,20,53.73,58.76,41.2
+1529287,2026-05-02,HH Pandya,Mumbai Indians,31,63.73,59.96,63.2
+1529287,2026-05-02,J Overton,Chennai Super Kings,49,58.72,63.4,83.0
+1529287,2026-05-02,JJ Bumrah,Mumbai Indians,45,50.64,58.01,25.8
+1529287,2026-05-02,Kartik Sharma,Chennai Super Kings,102,34.66,22.8,22.8
+1529287,2026-05-02,Krish Bhagat,Mumbai Indians,9,46.46,13.0,13.0
+1529287,2026-05-02,Mukesh Choudhary,Chennai Super Kings,14,48.0,50.5,36.8
+1529287,2026-05-02,Naman Dhir,Mumbai Indians,107,46.63,44.23,54.0
+1529287,2026-05-02,Noor Ahmad,Chennai Super Kings,75,52.58,54.96,59.0
+1529287,2026-05-02,PR Veer,Chennai Super Kings,3,49.3,48.5,48.5
+1529287,2026-05-02,R Minz,Mumbai Indians,13,35.61,6.33,6.33
+1529287,2026-05-02,RD Gaikwad,Chennai Super Kings,121,60.64,67.47,56.2
+1529287,2026-05-02,RD Rickelton,Mumbai Indians,87,64.68,76.1,73.8
+1529287,2026-05-02,S Dube,Chennai Super Kings,4,50.21,49.91,34.6
+1529287,2026-05-02,SA Yadav,Mumbai Indians,49,54.93,54.3,37.8
+1529287,2026-05-02,SV Samson,Chennai Super Kings,23,59.39,58.02,119.2
+1529287,2026-05-02,TA Boult,Mumbai Indians,18,50.47,56.95,29.6
+1529287,2026-05-02,Tilak Varma,Mumbai Indians,9,53.72,58.24,64.8
+1529287,2026-05-02,Urvil Patel,Chennai Super Kings,62,45.11,45.5,45.5
+1529287,2026-05-02,WG Jacks,Mumbai Indians,5,60.63,64.32,69.0
+1529288,2026-05-03,A Raghuvanshi,Kolkata Knight Riders,111,48.85,46.4,41.8
+1529288,2026-05-03,AM Rahane,Kolkata Knight Riders,89,48.82,49.83,32.2
+1529288,2026-05-03,AS Roy,Kolkata Knight Riders,53,42.73,35.47,50.2
+1529288,2026-05-03,Abhishek Sharma,Sunrisers Hyderabad,37,67.83,61.71,127.6
+1529288,2026-05-03,Aniket Verma,Sunrisers Hyderabad,14,33.74,32.65,11.4
+1529288,2026-05-03,C Green,Kolkata Knight Riders,57,63.57,70.46,84.8
+1529288,2026-05-03,CV Varun,Kolkata Knight Riders,109,51.18,55.66,58.2
+1529288,2026-05-03,E Malinga,Sunrisers Hyderabad,16,55.63,70.31,88.6
+1529288,2026-05-03,FH Allen,Kolkata Knight Riders,67,37.12,38.2,38.2
+1529288,2026-05-03,H Klaasen,Sunrisers Hyderabad,33,68.97,69.59,100.8
+1529288,2026-05-03,HV Patel,Sunrisers Hyderabad,16,49.77,56.91,15.4
+1529288,2026-05-03,Ishan Kishan,Sunrisers Hyderabad,80,61.46,56.45,83.2
+1529288,2026-05-03,Kartik Tyagi,Kolkata Knight Riders,73,47.92,39.46,64.6
+1529288,2026-05-03,MK Pandey,Kolkata Knight Riders,4,47.37,45.55,51.6
+1529288,2026-05-03,PJ Cummins,Sunrisers Hyderabad,53,55.62,64.65,44.0
+1529288,2026-05-03,R Powell,Kolkata Knight Riders,12,43.74,36.71,52.6
+1529288,2026-05-03,RK Singh,Kolkata Knight Riders,46,52.51,45.21,66.6
+1529288,2026-05-03,S Arora,Sunrisers Hyderabad,6,36.66,29.38,39.0
+1529288,2026-05-03,SP Narine,Kolkata Knight Riders,84,62.71,69.97,69.2
+1529288,2026-05-03,Sakib Hussain,Sunrisers Hyderabad,45,52.32,65.4,65.4
+1529288,2026-05-03,Shivang Kumar,Sunrisers Hyderabad,41,42.46,36.14,36.2
+1529288,2026-05-03,TM Head,Sunrisers Hyderabad,133,60.36,63.64,64.8
+1529288,2026-05-03,VG Arora,Kolkata Knight Riders,48,50.48,48.48,50.6
+1529289,2026-05-03,Arshad Khan,Gujarat Titans,21,49.03,48.3,63.4
+1529289,2026-05-03,Arshdeep Singh,Punjab Kings,77,50.28,50.68,60.8
+1529289,2026-05-03,B Sai Sudharsan,Gujarat Titans,97,69.78,82.92,88.6
+1529289,2026-05-03,C Connolly,Punjab Kings,18,57.76,72.0,70.8
+1529289,2026-05-03,JC Buttler,Gujarat Titans,78,63.89,72.12,69.8
+1529289,2026-05-03,JO Holder,Gujarat Titans,165,58.18,61.27,56.0
+1529289,2026-05-03,K Rabada,Gujarat Titans,96,58.39,66.23,88.6
+1529289,2026-05-03,M Jansen,Punjab Kings,80,50.02,50.82,29.0
+1529289,2026-05-03,MJ Suthar,Gujarat Titans,12,42.33,24.0,24.0
+1529289,2026-05-03,MP Stoinis,Punjab Kings,108,51.97,52.01,48.2
+1529289,2026-05-03,Mohammed Siraj,Gujarat Titans,77,49.06,50.77,56.8
+1529289,2026-05-03,N Wadhera,Punjab Kings,2,35.36,39.02,22.8
+1529289,2026-05-03,P Simran Singh,Punjab Kings,27,66.17,60.02,111.6
+1529289,2026-05-03,Priyansh Arya,Punjab Kings,6,62.78,72.88,101.4
+1529289,2026-05-03,R Tewatia,Gujarat Titans,6,33.74,35.97,22.4
+1529289,2026-05-03,Rashid Khan,Gujarat Titans,41,55.59,65.13,50.6
+1529289,2026-05-03,SS Iyer,Punjab Kings,43,58.64,57.59,97.8
+1529289,2026-05-03,Shubman Gill,Gujarat Titans,21,68.46,65.44,84.0
+1529289,2026-05-03,Suryansh Shedge,Punjab Kings,117,33.93,8.83,9.8
+1529289,2026-05-03,Vijaykumar Vyshak,Punjab Kings,79,42.51,42.09,13.4
+1529289,2026-05-03,Washington Sundar,Gujarat Titans,88,44.48,43.95,30.4
+1529289,2026-05-03,XC Bartlett,Punjab Kings,27,47.3,38.91,39.2
+1529289,2026-05-03,YS Chahal,Punjab Kings,4,50.47,54.5,32.6
+1529290,2026-05-04,AK Markram,Lucknow Super Giants,57,55.97,55.8,53.0
+1529290,2026-05-04,AM Ghazanfar,Mumbai Indians,33,52.42,62.14,71.4
+1529290,2026-05-04,Avesh Khan,Lucknow Super Giants,1,48.58,51.5,46.2
+1529290,2026-05-04,C Bosch,Mumbai Indians,67,58.52,56.0,56.0
+1529290,2026-05-04,DL Chahar,Mumbai Indians,7,43.37,46.63,27.4
+1529290,2026-05-04,Himmat Singh,Lucknow Super Giants,68,33.93,15.5,17.8
+1529290,2026-05-04,JJ Bumrah,Mumbai Indians,7,50.47,57.93,32.6
+1529290,2026-05-04,JP Inglis,Lucknow Super Giants,37,53.04,56.0,83.6
+1529290,2026-05-04,M Siddharth,Lucknow Super Giants,65,46.83,40.62,52.2
+1529290,2026-05-04,MR Marsh,Lucknow Super Giants,92,63.54,70.9,61.2
+1529290,2026-05-04,Mohammed Shami,Lucknow Super Giants,42,51.37,53.04,48.6
+1529290,2026-05-04,Mohsin Khan,Lucknow Super Giants,38,49.31,58.5,91.2
+1529290,2026-05-04,N Pooran,Lucknow Super Giants,141,52.21,54.23,30.0
+1529290,2026-05-04,Naman Dhir,Mumbai Indians,59,49.23,46.19,74.4
+1529290,2026-05-04,Prince Yadav,Lucknow Super Giants,10,52.56,54.5,66.4
+1529290,2026-05-04,RA Bawa,Mumbai Indians,4,34.38,9.8,9.8
+1529290,2026-05-04,RD Rickelton,Mumbai Indians,193,67.36,76.62,85.4
+1529290,2026-05-04,RG Sharma,Mumbai Indians,172,60.34,55.41,59.0
+1529290,2026-05-04,RR Pant,Lucknow Super Giants,31,57.31,62.8,48.8
+1529290,2026-05-04,Raghu Sharma,Mumbai Indians,48,51.99,12.0,12.0
+1529290,2026-05-04,SA Yadav,Mumbai Indians,32,53.7,54.27,33.4
+1529290,2026-05-04,Tilak Varma,Mumbai Indians,15,50.61,57.46,64.0
+1529290,2026-05-04,WG Jacks,Mumbai Indians,46,60.53,61.74,67.6
+1529291,2026-05-05,A Kamboj,Chennai Super Kings,5,59.78,63.4,80.8
+1529291,2026-05-05,AJ Hosein,Chennai Super Kings,62,56.94,68.6,68.6
+1529291,2026-05-05,AR Patel,Delhi Capitals,50,51.93,60.85,47.6
+1529291,2026-05-05,Ashutosh Sharma,Delhi Capitals,30,42.18,37.15,35.6
+1529291,2026-05-05,D Brevis,Chennai Super Kings,12,51.97,57.0,38.8
+1529291,2026-05-05,Gurjapneet Singh,Chennai Super Kings,49,42.92,34.4,34.4
+1529291,2026-05-05,J Overton,Chennai Super Kings,35,58.74,62.09,59.4
+1529291,2026-05-05,KK Nair,Delhi Capitals,25,42.88,42.11,34.0
+1529291,2026-05-05,KL Rahul,Delhi Capitals,36,70.57,72.96,129.2
+1529291,2026-05-05,Kartik Sharma,Chennai Super Kings,87,45.35,36.0,37.6
+1529291,2026-05-05,Kuldeep Yadav,Delhi Capitals,7,43.98,47.65,34.2
+1529291,2026-05-05,L Ngidi,Delhi Capitals,46,51.33,65.65,29.0
+1529291,2026-05-05,MA Starc,Delhi Capitals,13,53.04,64.36,52.6
+1529291,2026-05-05,Mukesh Choudhary,Chennai Super Kings,52,48.09,48.58,38.4
+1529291,2026-05-05,N Rana,Delhi Capitals,27,55.22,53.66,84.0
+1529291,2026-05-05,Noor Ahmad,Chennai Super Kings,70,54.0,55.39,65.6
+1529291,2026-05-05,P Nissanka,Delhi Capitals,41,54.72,55.62,54.2
+1529291,2026-05-05,RD Gaikwad,Chennai Super Kings,28,60.69,68.14,75.8
+1529291,2026-05-05,SV Samson,Chennai Super Kings,171,62.23,57.83,78.8
+1529291,2026-05-05,Sameer Rizvi,Delhi Capitals,84,42.18,35.35,20.6
+1529291,2026-05-05,T Natarajan,Delhi Capitals,2,42.3,44.74,14.4
+1529291,2026-05-05,T Stubbs,Delhi Capitals,62,50.18,50.43,44.0
+1529291,2026-05-05,Urvil Patel,Chennai Super Kings,33,46.91,48.8,48.8
+1529292,2026-05-06,Abhishek Sharma,Sunrisers Hyderabad,89,68.1,61.43,133.0
+1529292,2026-05-06,Arshdeep Singh,Punjab Kings,38,50.28,50.97,61.0
+1529292,2026-05-06,C Connolly,Punjab Kings,209,56.47,66.0,69.0
+1529292,2026-05-06,E Malinga,Sunrisers Hyderabad,53,54.49,67.12,77.6
+1529292,2026-05-06,H Klaasen,Sunrisers Hyderabad,121,67.55,68.97,92.6
+1529292,2026-05-06,Harsh Dubey,Sunrisers Hyderabad,7,50.81,55.2,49.8
+1529292,2026-05-06,Ishan Kishan,Sunrisers Hyderabad,113,64.4,56.64,59.8
+1529292,2026-05-06,LH Ferguson,Punjab Kings,41,48.3,49.1,45.8
+1529292,2026-05-06,M Jansen,Punjab Kings,43,50.21,51.47,42.0
+1529292,2026-05-06,MP Stoinis,Punjab Kings,66,49.93,52.48,67.8
+1529292,2026-05-06,Nithish Kumar Reddy,Sunrisers Hyderabad,109,56.4,51.14,74.8
+1529292,2026-05-06,P Simran Singh,Punjab Kings,7,63.0,59.48,94.0
+1529292,2026-05-06,PJ Cummins,Sunrisers Hyderabad,90,55.73,64.49,52.4
+1529292,2026-05-06,Priyansh Arya,Punjab Kings,5,64.05,70.31,77.6
+1529292,2026-05-06,R Smaran,Sunrisers Hyderabad,4,35.61,20.0,20.0
+1529292,2026-05-06,S Arora,Sunrisers Hyderabad,4,34.21,26.78,26.2
+1529292,2026-05-06,SS Iyer,Punjab Kings,21,62.23,57.49,79.0
+1529292,2026-05-06,Sakib Hussain,Sunrisers Hyderabad,40,50.71,62.0,43.2
+1529292,2026-05-06,Shashank Singh,Punjab Kings,12,44.48,40.57,45.6
+1529292,2026-05-06,Shivang Kumar,Sunrisers Hyderabad,68,42.46,36.75,23.2
+1529292,2026-05-06,Suryansh Shedge,Punjab Kings,59,36.66,24.29,32.4
+1529292,2026-05-06,TM Head,Sunrisers Hyderabad,82,61.6,65.08,84.6
+1529292,2026-05-06,Vijaykumar Vyshak,Punjab Kings,32,46.83,43.62,28.4
+1529292,2026-05-06,YS Chahal,Punjab Kings,39,50.39,54.23,32.4
+1529293,2026-05-07,AA Kulkarni,Lucknow Super Giants,25,35.61,11.5,11.5
+1529293,2026-05-07,AK Markram,Lucknow Super Giants,13,58.07,55.82,49.2
+1529293,2026-05-07,Akshat Raghuwanshi,Lucknow Super Giants,4,35.61,21.0,21.0
+1529293,2026-05-07,B Kumar,Royal Challengers Bengaluru,12,58.54,55.15,108.8
+1529293,2026-05-07,D Padikkal,Royal Challengers Bengaluru,62,53.99,52.84,74.2
+1529293,2026-05-07,DS Rathi,Lucknow Super Giants,10,47.8,40.95,26.4
+1529293,2026-05-07,Himmat Singh,Lucknow Super Giants,4,34.21,23.0,29.0
+1529293,2026-05-07,JG Bethell,Royal Challengers Bengaluru,20,48.85,48.0,48.0
+1529293,2026-05-07,JM Sharma,Royal Challengers Bengaluru,5,39.39,43.62,32.0
+1529293,2026-05-07,JR Hazlewood,Royal Challengers Bengaluru,37,53.11,62.16,60.4
+1529293,2026-05-07,KH Pandya,Royal Challengers Bengaluru,112,51.18,54.94,50.8
+1529293,2026-05-07,MP Yadav,Lucknow Super Giants,6,50.71,60.43,36.4
+1529293,2026-05-07,MR Marsh,Lucknow Super Giants,227,61.08,71.23,74.6
+1529293,2026-05-07,Mohammed Shami,Lucknow Super Giants,47,51.8,52.95,43.4
+1529293,2026-05-07,N Pooran,Lucknow Super Giants,72,54.23,55.11,51.2
+1529293,2026-05-07,Prince Yadav,Lucknow Super Giants,130,49.14,51.53,59.8
+1529293,2026-05-07,R Shepherd,Royal Challengers Bengaluru,51,44.28,42.22,30.8
+1529293,2026-05-07,RM Patidar,Royal Challengers Bengaluru,135,49.41,55.96,29.6
+1529293,2026-05-07,RR Pant,Lucknow Super Giants,82,57.57,62.56,45.4
+1529293,2026-05-07,Rasikh Salam,Royal Challengers Bengaluru,33,46.83,42.28,52.2
+1529293,2026-05-07,Shahbaz Ahmed,Lucknow Super Giants,70,42.92,36.61,30.4
+1529293,2026-05-07,Suyash Sharma,Royal Challengers Bengaluru,4,48.42,36.2,34.0
+1529293,2026-05-07,TH David,Royal Challengers Bengaluru,88,42.88,41.51,27.0
+1529293,2026-05-07,V Kohli,Royal Challengers Bengaluru,2,68.88,64.99,83.2
+1529294,2026-05-08,A Raghuvanshi,Kolkata Knight Riders,23,51.66,48.48,45.0
+1529294,2026-05-08,AM Rahane,Kolkata Knight Riders,35,49.0,50.02,33.4
+1529294,2026-05-08,AR Patel,Delhi Capitals,60,50.61,60.79,34.2
+1529294,2026-05-08,AS Roy,Kolkata Knight Riders,90,43.79,36.35,43.0
+1529294,2026-05-08,Ashutosh Sharma,Delhi Capitals,79,42.18,36.89,35.2
+1529294,2026-05-08,C Green,Kolkata Knight Riders,93,62.93,70.11,78.6
+1529294,2026-05-08,CV Varun,Kolkata Knight Riders,16,52.86,56.26,77.4
+1529294,2026-05-08,FH Allen,Kolkata Knight Riders,206,44.28,43.0,34.2
+1529294,2026-05-08,KL Rahul,Delhi Capitals,47,71.77,72.72,111.8
+1529294,2026-05-08,Kartik Tyagi,Kolkata Knight Riders,82,49.77,40.62,70.0
+1529294,2026-05-08,Kuldeep Yadav,Delhi Capitals,4,41.0,47.28,19.8
+1529294,2026-05-08,L Ngidi,Delhi Capitals,16,51.33,64.83,28.8
+1529294,2026-05-08,MA Starc,Delhi Capitals,17,52.28,63.41,52.0
+1529294,2026-05-08,MK Pandey,Kolkata Knight Riders,4,47.37,45.31,52.0
+1529294,2026-05-08,Mukesh Kumar,Delhi Capitals,4,49.2,46.77,26.4
+1529294,2026-05-08,N Rana,Delhi Capitals,16,53.55,53.44,83.6
+1529294,2026-05-08,P Nissanka,Delhi Capitals,106,54.54,54.0,43.4
+1529294,2026-05-08,R Powell,Kolkata Knight Riders,12,38.04,36.0,37.6
+1529294,2026-05-08,RK Singh,Kolkata Knight Riders,4,50.0,45.22,72.6
+1529294,2026-05-08,SP Narine,Kolkata Knight Riders,62,63.83,70.04,75.2
+1529294,2026-05-08,Sameer Rizvi,Delhi Capitals,7,43.79,37.38,36.2
+1529294,2026-05-08,T Stubbs,Delhi Capitals,6,49.76,50.7,36.0
+1529294,2026-05-08,V Nigam,Delhi Capitals,2,46.84,50.17,36.4
+1529294,2026-05-08,VG Arora,Kolkata Knight Riders,39,48.83,48.46,45.0
+1529295,2026-05-09,Arshad Khan,Gujarat Titans,12,49.19,47.0,58.0
+1529295,2026-05-09,B Sai Sudharsan,Gujarat Titans,107,66.69,83.2,99.2
+1529295,2026-05-09,Brijesh Sharma,Rajasthan Royals,71,48.0,45.71,36.0
+1529295,2026-05-09,D Ferreira,Rajasthan Royals,21,59.21,50.25,82.8
+1529295,2026-05-09,Dhruv Jurel,Rajasthan Royals,56,52.07,44.67,57.2
+1529295,2026-05-09,JC Archer,Rajasthan Royals,19,59.47,64.82,74.2
+1529295,2026-05-09,JC Buttler,Gujarat Titans,37,66.61,72.16,65.6
+1529295,2026-05-09,JO Holder,Gujarat Titans,131,58.0,63.34,87.0
+1529295,2026-05-09,K Rabada,Gujarat Titans,71,60.04,66.54,84.0
+1529295,2026-05-09,MD Shanaka,Rajasthan Royals,30,34.38,17.5,17.5
+1529295,2026-05-09,Mohammed Siraj,Gujarat Titans,36,51.02,50.99,52.6
+1529295,2026-05-09,N Sindhu,Gujarat Titans,12,42.64,35.0,35.0
+1529295,2026-05-09,R Sai Kishore,Gujarat Titans,5,50.47,53.92,51.0
+1529295,2026-05-09,R Tewatia,Gujarat Titans,30,33.46,35.71,18.4
+1529295,2026-05-09,RA Jadeja,Rajasthan Royals,109,57.54,57.46,60.6
+1529295,2026-05-09,Rashid Khan,Gujarat Titans,176,52.37,64.97,50.4
+1529295,2026-05-09,SB Dubey,Rajasthan Royals,29,36.66,28.31,38.0
+1529295,2026-05-09,SO Hetmyer,Rajasthan Royals,14,33.74,38.58,25.2
+1529295,2026-05-09,Shubman Gill,Gujarat Titans,168,68.34,65.09,55.4
+1529295,2026-05-09,TU Deshpande,Rajasthan Royals,14,48.2,46.92,43.6
+1529295,2026-05-09,V Suryavanshi,Rajasthan Royals,80,70.98,85.06,89.2
+1529295,2026-05-09,Washington Sundar,Gujarat Titans,95,46.84,44.53,43.8
+1529295,2026-05-09,YBK Jaiswal,Rajasthan Royals,15,60.95,69.26,53.2
+1529295,2026-05-09,Yash Raj Punja,Rajasthan Royals,40,53.82,61.0,61.0
+1529296,2026-05-10,A Kamboj,Chennai Super Kings,82,57.83,60.62,67.2
+1529296,2026-05-10,AJ Hosein,Chennai Super Kings,2,52.09,67.5,67.4
+1529296,2026-05-10,AK Markram,Lucknow Super Giants,10,54.25,55.18,47.4
+1529296,2026-05-10,Akshat Raghuwanshi,Lucknow Super Giants,34,35.61,12.5,12.5
+1529296,2026-05-10,Avesh Khan,Lucknow Super Giants,49,48.58,50.88,30.6
+1529296,2026-05-10,D Brevis,Chennai Super Kings,38,48.27,55.04,23.8
+1529296,2026-05-10,DS Rathi,Lucknow Super Giants,83,43.91,39.4,17.8
+1529296,2026-05-10,Himmat Singh,Lucknow Super Giants,33,33.93,20.62,29.0
+1529296,2026-05-10,J Overton,Chennai Super Kings,117,57.44,59.83,62.6
+1529296,2026-05-10,JP Inglis,Lucknow Super Giants,183,53.12,54.54,77.0
+1529296,2026-05-10,Kartik Sharma,Chennai Super Kings,28,50.56,43.29,54.0
+1529296,2026-05-10,MR Marsh,Lucknow Super Giants,20,63.65,73.63,105.6
+1529296,2026-05-10,Mohammed Shami,Lucknow Super Giants,8,52.15,52.91,51.4
+1529296,2026-05-10,Mukesh Choudhary,Chennai Super Kings,9,48.09,48.75,48.0
+1529296,2026-05-10,N Pooran,Lucknow Super Giants,5,53.56,55.28,63.0
+1529296,2026-05-10,Noor Ahmad,Chennai Super Kings,46,52.58,55.7,56.0
+1529296,2026-05-10,PR Veer,Chennai Super Kings,35,38.29,33.33,33.33
+1529296,2026-05-10,Prince Yadav,Lucknow Super Giants,14,53.48,56.44,63.4
+1529296,2026-05-10,RD Gaikwad,Chennai Super Kings,76,60.33,67.64,76.8
+1529296,2026-05-10,RR Pant,Lucknow Super Giants,27,56.17,62.7,60.8
+1529296,2026-05-10,S Dube,Chennai Super Kings,31,46.11,49.39,26.6
+1529296,2026-05-10,SV Samson,Chennai Super Kings,80,67.2,58.44,94.6
+1529296,2026-05-10,Shahbaz Ahmed,Lucknow Super Giants,156,42.94,37.17,30.2
+1529296,2026-05-10,Urvil Patel,Chennai Super Kings,147,46.28,46.17,40.8
+1529297,2026-05-10,AM Ghazanfar,Mumbai Indians,36,50.32,58.5,63.6
+1529297,2026-05-10,B Kumar,Royal Challengers Bengaluru,169,56.47,54.93,88.0
+1529297,2026-05-10,C Bosch,Mumbai Indians,165,53.92,58.2,58.2
+1529297,2026-05-10,D Padikkal,Royal Challengers Bengaluru,26,55.56,52.95,81.4
+1529297,2026-05-10,DL Chahar,Mumbai Indians,75,41.0,46.23,20.4
+1529297,2026-05-10,JG Bethell,Royal Challengers Bengaluru,51,44.77,43.33,45.2
+1529297,2026-05-10,JJ Bumrah,Mumbai Indians,18,50.65,57.6,31.8
+1529297,2026-05-10,JM Sharma,Royal Challengers Bengaluru,48,35.56,43.03,22.0
+1529297,2026-05-10,JR Hazlewood,Royal Challengers Bengaluru,46,53.96,61.61,56.0
+1529297,2026-05-10,KH Pandya,Royal Challengers Bengaluru,136,54.96,55.32,56.8
+1529297,2026-05-10,Naman Dhir,Mumbai Indians,97,49.57,46.58,65.4
+1529297,2026-05-10,R Shepherd,Royal Challengers Bengaluru,42,44.28,42.54,35.4
+1529297,2026-05-10,RA Bawa,Mumbai Indians,60,33.93,8.83,10.2
+1529297,2026-05-10,RD Rickelton,Mumbai Indians,34,64.29,81.91,120.4
+1529297,2026-05-10,RG Sharma,Mumbai Indians,52,60.43,55.83,90.2
+1529297,2026-05-10,RM Patidar,Royal Challengers Bengaluru,32,54.99,57.48,42.4
+1529297,2026-05-10,Raghu Sharma,Mumbai Indians,4,50.57,30.0,30.0
+1529297,2026-05-10,Rasikh Salam,Royal Challengers Bengaluru,49,46.83,41.79,48.8
+1529297,2026-05-10,SA Yadav,Mumbai Indians,2,53.45,54.15,39.4
+1529297,2026-05-10,Suyash Sharma,Royal Challengers Bengaluru,3,44.7,35.31,32.6
+1529297,2026-05-10,TH David,Royal Challengers Bengaluru,2,44.48,42.28,37.4
+1529297,2026-05-10,Tilak Varma,Mumbai Indians,123,50.8,56.8,63.0
+1529297,2026-05-10,V Kohli,Royal Challengers Bengaluru,10,67.82,64.76,65.8
+1529297,2026-05-10,WG Jacks,Mumbai Indians,23,55.89,61.08,54.8
+1529298,2026-05-11,AR Patel,Delhi Capitals,126,50.61,60.78,39.6
+1529298,2026-05-11,Abishek Porel,Delhi Capitals,13,46.63,44.76,30.4
+1529298,2026-05-11,Arshdeep Singh,Punjab Kings,82,50.28,50.83,44.0
+1529298,2026-05-11,Ashutosh Sharma,Delhi Capitals,54,45.35,38.34,50.2
+1529298,2026-05-11,Auqib Nabi,Delhi Capitals,42,46.3,6.67,6.67
+1529298,2026-05-11,C Connolly,Punjab Kings,84,61.81,80.3,103.0
+1529298,2026-05-11,DA Miller,Delhi Capitals,113,38.18,45.58,27.8
+1529298,2026-05-11,KL Rahul,Delhi Capitals,21,67.85,72.56,107.0
+1529298,2026-05-11,L Ngidi,Delhi Capitals,7,50.23,62.88,29.8
+1529298,2026-05-11,M Jansen,Punjab Kings,16,50.21,51.28,42.2
+1529298,2026-05-11,M Tiwari,Delhi Capitals,111,35.61,13.5,13.5
+1529298,2026-05-11,MA Starc,Delhi Capitals,67,50.23,62.56,31.0
+1529298,2026-05-11,MP Stoinis,Punjab Kings,32,51.56,52.59,76.6
+1529298,2026-05-11,Mukesh Kumar,Delhi Capitals,41,44.61,45.7,12.4
+1529298,2026-05-11,P Simran Singh,Punjab Kings,42,61.17,58.63,63.8
+1529298,2026-05-11,Priyansh Arya,Punjab Kings,116,59.75,67.89,72.0
+1529298,2026-05-11,SS Iyer,Punjab Kings,113,57.88,57.23,57.6
+1529298,2026-05-11,SU Parakh,Delhi Capitals,35,35.61,2.0,2.0
+1529298,2026-05-11,Shashank Singh,Punjab Kings,2,42.88,40.0,47.2
+1529298,2026-05-11,Suryansh Shedge,Punjab Kings,45,42.18,28.62,43.0
+1529298,2026-05-11,T Stubbs,Delhi Capitals,20,47.51,49.68,25.8
+1529298,2026-05-11,YS Chahal,Punjab Kings,12,50.65,54.15,38.4
+1529298,2026-05-11,Yash Thakur,Punjab Kings,74,48.55,49.19,24.4
+1529299,2026-05-12,Abhishek Sharma,Sunrisers Hyderabad,16,65.68,61.74,125.8
+1529299,2026-05-12,Arshad Khan,Gujarat Titans,4,43.94,45.41,53.2
+1529299,2026-05-12,B Sai Sudharsan,Gujarat Titans,107,70.76,83.67,120.2
+1529299,2026-05-12,E Malinga,Sunrisers Hyderabad,4,55.35,66.33,66.8
+1529299,2026-05-12,H Klaasen,Sunrisers Hyderabad,42,68.09,69.83,91.4
+1529299,2026-05-12,Ishan Kishan,Sunrisers Hyderabad,41,59.65,57.07,82.0
+1529299,2026-05-12,JC Buttler,Gujarat Titans,61,65.97,71.89,70.4
+1529299,2026-05-12,JO Holder,Gujarat Titans,128,63.3,64.67,109.4
+1529299,2026-05-12,K Rabada,Gujarat Titans,121,57.16,66.59,66.2
+1529299,2026-05-12,M Prasidh Krishna,Gujarat Titans,74,50.55,52.71,58.2
+1529299,2026-05-12,Mohammed Siraj,Gujarat Titans,73,49.06,50.87,50.8
+1529299,2026-05-12,N Sindhu,Gujarat Titans,56,35.61,23.5,23.5
+1529299,2026-05-12,Nithish Kumar Reddy,Sunrisers Hyderabad,15,56.86,52.66,79.6
+1529299,2026-05-12,PJ Cummins,Sunrisers Hyderabad,86,56.91,64.83,42.4
+1529299,2026-05-12,PP Hinge,Sunrisers Hyderabad,89,55.05,74.25,74.25
+1529299,2026-05-12,R Smaran,Sunrisers Hyderabad,15,35.61,12.0,12.0
+1529299,2026-05-12,R Tewatia,Gujarat Titans,12,33.46,35.66,22.2
+1529299,2026-05-12,Rashid Khan,Gujarat Titans,37,58.15,65.72,83.0
+1529299,2026-05-12,S Arora,Sunrisers Hyderabad,32,34.21,24.5,20.4
+1529299,2026-05-12,Sakib Hussain,Sunrisers Hyderabad,71,50.15,58.86,41.8
+1529299,2026-05-12,Shivang Kumar,Sunrisers Hyderabad,10,46.31,40.22,35.0
+1529299,2026-05-12,Shubman Gill,Gujarat Titans,21,69.38,65.89,83.0
+1529299,2026-05-12,TM Head,Sunrisers Hyderabad,2,59.73,65.43,92.0
+1529299,2026-05-12,Washington Sundar,Gujarat Titans,108,48.06,45.18,51.0
+1529300,2026-05-13,A Raghuvanshi,Kolkata Knight Riders,133,48.85,47.69,38.6
+1529300,2026-05-13,AM Rahane,Kolkata Knight Riders,59,48.82,49.95,30.8
+1529300,2026-05-13,AS Roy,Kolkata Knight Riders,3,44.28,38.9,51.8
+1529300,2026-05-13,B Kumar,Royal Challengers Bengaluru,49,60.65,55.5,98.0
+1529300,2026-05-13,C Green,Kolkata Knight Riders,58,60.69,70.69,97.4
+1529300,2026-05-13,D Padikkal,Royal Challengers Bengaluru,83,54.06,52.64,79.8
+1529300,2026-05-13,FH Allen,Kolkata Knight Riders,40,56.79,66.29,62.6
+1529300,2026-05-13,JA Duffy,Royal Challengers Bengaluru,9,55.41,75.33,75.33
+1529300,2026-05-13,JG Bethell,Royal Challengers Bengaluru,33,44.28,44.43,32.4
+1529300,2026-05-13,JM Sharma,Royal Challengers Bengaluru,24,37.35,43.11,26.0
+1529300,2026-05-13,JR Hazlewood,Royal Challengers Bengaluru,50,54.06,61.28,62.8
+1529300,2026-05-13,KH Pandya,Royal Challengers Bengaluru,9,64.67,55.84,72.2
+1529300,2026-05-13,Kartik Tyagi,Kolkata Knight Riders,117,50.76,42.0,70.2
+1529300,2026-05-13,MK Pandey,Kolkata Knight Riders,12,44.91,45.08,35.2
+1529300,2026-05-13,R Powell,Kolkata Knight Riders,4,34.87,35.33,27.0
+1529300,2026-05-13,RK Singh,Kolkata Knight Riders,85,49.44,44.62,72.2
+1529300,2026-05-13,RM Patidar,Royal Challengers Bengaluru,21,54.72,57.0,45.2
+1529300,2026-05-13,Rasikh Salam,Royal Challengers Bengaluru,48,46.83,42.15,26.0
+1529300,2026-05-13,SP Narine,Kolkata Knight Riders,42,56.91,70.0,67.0
+1529300,2026-05-13,TH David,Royal Challengers Bengaluru,6,42.88,41.62,26.6
+1529300,2026-05-13,V Kohli,Royal Challengers Bengaluru,193,66.27,64.57,58.8
+1529300,2026-05-13,VG Arora,Kolkata Knight Riders,4,48.2,48.24,44.2
+1529300,2026-05-13,VR Iyer,Royal Challengers Bengaluru,4,45.92,51.43,22.0
+1529301,2026-05-14,Arshdeep Singh,Punjab Kings,22,52.43,51.16,52.4
+1529301,2026-05-14,Azmatullah Omarzai,Punjab Kings,152,46.83,41.65,53.2
+1529301,2026-05-14,C Bosch,Mumbai Indians,56,55.5,76.0,70.0
+1529301,2026-05-14,C Connolly,Punjab Kings,39,65.55,80.64,83.2
+1529301,2026-05-14,DL Chahar,Mumbai Indians,83,46.45,46.52,30.2
+1529301,2026-05-14,JJ Bumrah,Mumbai Indians,13,48.78,57.35,25.6
+1529301,2026-05-14,M Jansen,Punjab Kings,34,50.21,50.53,31.2
+1529301,2026-05-14,Naman Dhir,Mumbai Indians,19,52.32,48.06,62.2
+1529301,2026-05-14,P Simran Singh,Punjab Kings,123,57.99,58.37,70.2
+1529301,2026-05-14,Priyansh Arya,Punjab Kings,50,62.32,69.61,58.2
+1529301,2026-05-14,RA Bawa,Mumbai Indians,53,33.93,16.14,18.4
+1529301,2026-05-14,RD Rickelton,Mumbai Indians,102,64.08,79.83,111.4
+1529301,2026-05-14,RG Sharma,Mumbai Indians,45,64.94,55.82,68.6
+1529301,2026-05-14,Raghu Sharma,Mumbai Indians,7,47.42,21.33,21.33
+1529301,2026-05-14,SE Rutherford,Mumbai Indians,34,38.5,37.73,42.4
+1529301,2026-05-14,SN Thakur,Mumbai Indians,160,39.16,49.16,22.6
+1529301,2026-05-14,SS Iyer,Punjab Kings,12,61.44,57.62,76.8
+1529301,2026-05-14,Shashank Singh,Punjab Kings,6,37.15,39.25,27.8
+1529301,2026-05-14,Suryansh Shedge,Punjab Kings,18,43.34,30.44,48.8
+1529301,2026-05-14,Tilak Varma,Mumbai Indians,157,53.45,57.82,47.4
+1529301,2026-05-14,Vishnu Vinod,Punjab Kings,29,34.21,22.67,23.4
+1529301,2026-05-14,WG Jacks,Mumbai Indians,71,55.22,59.56,43.6
+1529301,2026-05-14,XC Bartlett,Punjab Kings,47,50.27,37.92,30.2
+1529301,2026-05-14,YS Chahal,Punjab Kings,49,47.74,53.92,33.0
+1529302,2026-05-15,A Kamboj,Chennai Super Kings,2,53.54,61.59,56.6
+1529302,2026-05-15,AK Markram,Lucknow Super Giants,12,53.03,54.51,30.6
+1529302,2026-05-15,Abdul Samad,Lucknow Super Giants,17,34.65,30.01,28.0
+1529302,2026-05-15,Akash Singh,Lucknow Super Giants,119,46.83,40.1,32.6
+1529302,2026-05-15,D Brevis,Chennai Super Kings,49,49.13,54.33,27.8
+1529302,2026-05-15,Gurjapneet Singh,Chennai Super Kings,4,43.35,36.83,34.2
+1529302,2026-05-15,JP Inglis,Lucknow Super Giants,62,59.89,63.71,83.0
+1529302,2026-05-15,Kartik Sharma,Chennai Super Kings,141,46.12,41.38,56.4
+1529302,2026-05-15,MD Choudhary,Lucknow Super Giants,35,44.57,41.5,35.6
+1529302,2026-05-15,MP Yadav,Lucknow Super Giants,18,50.98,53.62,36.4
+1529302,2026-05-15,MR Marsh,Lucknow Super Giants,198,65.97,72.82,91.6
+1529302,2026-05-15,Mohammed Shami,Lucknow Super Giants,40,52.23,52.56,44.2
+1529302,2026-05-15,Mukesh Choudhary,Chennai Super Kings,54,48.0,46.86,40.8
+1529302,2026-05-15,N Pooran,Lucknow Super Giants,82,52.0,54.78,56.6
+1529302,2026-05-15,Noor Ahmad,Chennai Super Kings,16,52.36,55.5,61.2
+1529302,2026-05-15,PR Veer,Chennai Super Kings,23,38.07,33.75,33.75
+1529302,2026-05-15,Prince Yadav,Lucknow Super Giants,4,52.42,53.94,51.0
+1529302,2026-05-15,RD Gaikwad,Chennai Super Kings,25,56.06,67.74,81.4
+1529302,2026-05-15,RR Pant,Lucknow Super Giants,4,56.54,62.44,49.2
+1529302,2026-05-15,S Dube,Chennai Super Kings,70,46.11,49.18,25.4
+1529302,2026-05-15,SH Johnson,Chennai Super Kings,54,42.83,30.11,25.0
+1529302,2026-05-15,SV Samson,Chennai Super Kings,36,61.84,58.56,105.6
+1529302,2026-05-15,Shahbaz Ahmed,Lucknow Super Giants,35,50.01,39.11,57.8
+1529302,2026-05-15,Urvil Patel,Chennai Super Kings,22,55.51,60.57,69.8
+1529303,2026-05-16,A Raghuvanshi,Kolkata Knight Riders,170,52.05,50.27,61.2
+1529303,2026-05-16,AM Rahane,Kolkata Knight Riders,28,49.2,50.0,42.2
+1529303,2026-05-16,AS Roy,Kolkata Knight Riders,14,43.79,37.27,49.6
+1529303,2026-05-16,Arshad Khan,Gujarat Titans,6,42.91,43.61,46.2
+1529303,2026-05-16,B Sai Sudharsan,Gujarat Titans,113,68.58,84.12,101.6
+1529303,2026-05-16,C Green,Kolkata Knight Riders,143,62.4,70.38,76.0
+1529303,2026-05-16,CV Varun,Kolkata Knight Riders,3,53.44,55.81,78.6
+1529303,2026-05-16,FH Allen,Kolkata Knight Riders,191,56.67,63.0,67.8
+1529303,2026-05-16,JC Buttler,Gujarat Titans,105,66.34,71.81,72.4
+1529303,2026-05-16,JO Holder,Gujarat Titans,9,64.08,65.88,116.0
+1529303,2026-05-16,K Rabada,Gujarat Titans,12,58.36,67.16,89.0
+1529303,2026-05-16,Kartik Tyagi,Kolkata Knight Riders,4,55.02,44.42,86.0
+1529303,2026-05-16,M Pathirana,Kolkata Knight Riders,8,50.61,62.62,50.6
+1529303,2026-05-16,MK Pandey,Kolkata Knight Riders,12,37.35,44.89,29.8
+1529303,2026-05-16,Mohammed Siraj,Gujarat Titans,44,51.02,51.05,56.8
+1529303,2026-05-16,N Sindhu,Gujarat Titans,5,42.64,34.33,34.33
+1529303,2026-05-16,R Sai Kishore,Gujarat Titans,33,48.98,52.04,38.2
+1529303,2026-05-16,R Tewatia,Gujarat Titans,6,33.46,35.46,21.4
+1529303,2026-05-16,RK Singh,Kolkata Knight Riders,4,52.79,45.2,86.6
+1529303,2026-05-16,Rashid Khan,Gujarat Titans,10,57.82,65.53,75.8
+1529303,2026-05-16,SP Narine,Kolkata Knight Riders,75,59.6,69.86,66.4
+1529303,2026-05-16,SR Dubey,Kolkata Knight Riders,42,46.46,10.0,10.0
+1529303,2026-05-16,Shubman Gill,Gujarat Titans,169,67.14,65.54,76.0
+1529303,2026-05-16,Washington Sundar,Gujarat Titans,4,50.99,45.99,63.6
+1529304,2026-05-17,Arshdeep Singh,Punjab Kings,36,50.28,50.85,50.6
+1529304,2026-05-17,Azmatullah Omarzai,Punjab Kings,38,50.92,47.78,62.2
+1529304,2026-05-17,B Kumar,Royal Challengers Bengaluru,74,60.19,55.47,99.8
+1529304,2026-05-17,C Connolly,Punjab Kings,79,59.43,77.17,84.0
+1529304,2026-05-17,D Padikkal,Royal Challengers Bengaluru,101,58.98,52.99,71.4
+1529304,2026-05-17,Harpreet Brar,Punjab Kings,97,47.04,43.98,52.8
+1529304,2026-05-17,JG Bethell,Royal Challengers Bengaluru,31,45.75,43.0,32.6
+1529304,2026-05-17,JM Sharma,Royal Challengers Bengaluru,12,37.35,42.82,26.0
+1529304,2026-05-17,JR Hazlewood,Royal Challengers Bengaluru,52,53.51,61.04,61.0
+1529304,2026-05-17,KH Pandya,Royal Challengers Bengaluru,5,60.77,55.54,64.2
+1529304,2026-05-17,LH Ferguson,Punjab Kings,2,48.3,48.94,44.2
+1529304,2026-05-17,MP Stoinis,Punjab Kings,67,50.94,52.42,68.8
+1529304,2026-05-17,P Simran Singh,Punjab Kings,6,64.82,59.38,60.4
+1529304,2026-05-17,Priyansh Arya,Punjab Kings,10,62.63,68.93,49.2
+1529304,2026-05-17,R Shepherd,Royal Challengers Bengaluru,44,44.28,42.52,42.6
+1529304,2026-05-17,Rasikh Salam,Royal Challengers Bengaluru,110,46.83,42.43,34.4
+1529304,2026-05-17,SS Iyer,Punjab Kings,13,58.72,57.3,49.0
+1529304,2026-05-17,Shashank Singh,Punjab Kings,114,33.74,38.62,20.0
+1529304,2026-05-17,Suryansh Shedge,Punjab Kings,67,44.54,29.2,52.4
+1529304,2026-05-17,Suyash Sharma,Royal Challengers Bengaluru,31,40.57,34.43,32.2
+1529304,2026-05-17,TH David,Royal Challengers Bengaluru,70,39.19,41.05,23.8
+1529304,2026-05-17,V Kohli,Royal Challengers Bengaluru,124,70.11,65.03,65.6
+1529304,2026-05-17,VR Iyer,Royal Challengers Bengaluru,147,38.38,50.69,20.4
+1529304,2026-05-17,YS Chahal,Punjab Kings,32,49.77,53.89,41.8
+1529305,2026-05-17,AF Milne,Rajasthan Royals,3,46.69,40.8,36.8
+1529305,2026-05-17,AR Patel,Delhi Capitals,93,59.39,61.15,57.4
+1529305,2026-05-17,Abishek Porel,Delhi Capitals,101,46.36,43.82,29.8
+1529305,2026-05-17,Ashutosh Sharma,Delhi Capitals,38,46.36,38.87,52.0
+1529305,2026-05-17,Brijesh Sharma,Rajasthan Royals,66,48.09,48.88,48.4
+1529305,2026-05-17,D Ferreira,Rajasthan Royals,10,51.56,48.0,82.0
+1529305,2026-05-17,DA Miller,Delhi Capitals,27,48.45,46.03,44.2
+1529305,2026-05-17,Dhruv Jurel,Rajasthan Royals,107,53.9,44.88,62.6
+1529305,2026-05-17,JC Archer,Rajasthan Royals,76,55.61,64.1,65.4
+1529305,2026-05-17,KL Rahul,Delhi Capitals,92,71.74,72.23,52.0
+1529305,2026-05-17,L Ngidi,Delhi Capitals,89,50.23,60.73,16.0
+1529305,2026-05-17,M Tiwari,Delhi Capitals,74,46.28,46.0,46.0
+1529305,2026-05-17,MA Starc,Delhi Capitals,155,50.61,62.64,43.4
+1529305,2026-05-17,MD Shanaka,Rajasthan Royals,70,34.38,20.0,20.0
+1529305,2026-05-17,Mukesh Kumar,Delhi Capitals,0,44.79,45.59,18.4
+1529305,2026-05-17,R Parag,Rajasthan Royals,111,49.03,46.09,66.2
+1529305,2026-05-17,SB Dubey,Rajasthan Royals,9,36.66,28.35,32.8
+1529305,2026-05-17,SU Parakh,Delhi Capitals,17,35.61,18.5,18.5
+1529305,2026-05-17,T Stubbs,Delhi Capitals,16,48.5,49.02,29.0
+1529305,2026-05-17,V Suryavanshi,Rajasthan Royals,98,70.98,84.78,86.4
+1529305,2026-05-17,YBK Jaiswal,Rajasthan Royals,36,54.61,68.56,40.8
+1529305,2026-05-17,Yash Raj Punja,Rajasthan Royals,9,52.89,54.0,54.0
+1529306,2026-05-18,A Kamboj,Chennai Super Kings,36,51.38,59.0,45.0
+1529306,2026-05-18,AJ Hosein,Chennai Super Kings,46,52.29,58.14,64.6
+1529306,2026-05-18,Abhishek Sharma,Sunrisers Hyderabad,52,63.14,61.22,73.6
+1529306,2026-05-18,D Brevis,Chennai Super Kings,88,48.94,54.12,26.6
+1529306,2026-05-18,E Malinga,Sunrisers Hyderabad,60,55.72,63.05,37.6
+1529306,2026-05-18,H Klaasen,Sunrisers Hyderabad,97,64.63,69.38,83.6
+1529306,2026-05-18,Ishan Kishan,Sunrisers Hyderabad,138,59.65,56.95,79.6
+1529306,2026-05-18,Kartik Sharma,Chennai Super Kings,68,54.17,52.44,77.8
+1529306,2026-05-18,Mukesh Choudhary,Chennai Super Kings,81,48.0,47.18,38.0
+1529306,2026-05-18,Nithish Kumar Reddy,Sunrisers Hyderabad,22,58.47,51.69,62.8
+1529306,2026-05-18,Noor Ahmad,Chennai Super Kings,39,52.58,54.69,49.4
+1529306,2026-05-18,PJ Cummins,Sunrisers Hyderabad,115,61.63,65.1,58.8
+1529306,2026-05-18,PP Hinge,Sunrisers Hyderabad,44,53.39,77.2,77.2
+1529306,2026-05-18,PR Veer,Chennai Super Kings,23,37.12,31.6,31.6
+1529306,2026-05-18,R Smaran,Sunrisers Hyderabad,13,35.61,13.0,13.0
+1529306,2026-05-18,RD Gaikwad,Chennai Super Kings,19,58.15,67.23,76.8
+1529306,2026-05-18,S Arora,Sunrisers Hyderabad,20,34.21,25.18,26.0
+1529306,2026-05-18,S Dube,Chennai Super Kings,53,47.51,49.41,32.0
+1529306,2026-05-18,SH Johnson,Chennai Super Kings,20,42.39,32.5,26.4
+1529306,2026-05-18,SV Samson,Chennai Super Kings,79,66.97,58.44,69.0
+1529306,2026-05-18,Sakib Hussain,Sunrisers Hyderabad,92,50.71,60.38,46.0
+1529306,2026-05-18,Shivang Kumar,Sunrisers Hyderabad,9,43.35,37.2,24.0
+1529306,2026-05-18,TM Head,Sunrisers Hyderabad,14,57.86,64.16,79.0
+1529306,2026-05-18,Urvil Patel,Chennai Super Kings,45,56.73,55.75,55.2
+1529307,2026-05-19,A Badoni,Lucknow Super Giants,14,46.56,38.94,42.4
+1529307,2026-05-19,Abdul Samad,Lucknow Super Giants,12,33.74,29.83,17.0
+1529307,2026-05-19,Akash Singh,Lucknow Super Giants,35,48.44,47.27,56.2
+1529307,2026-05-19,Brijesh Sharma,Rajasthan Royals,11,49.46,50.78,45.4
+1529307,2026-05-19,D Ferreira,Rajasthan Royals,42,54.39,45.29,76.0
+1529307,2026-05-19,DS Rathi,Lucknow Super Giants,11,50.8,41.48,26.4
+1529307,2026-05-19,Dhruv Jurel,Rajasthan Royals,103,54.25,46.06,78.0
+1529307,2026-05-19,JC Archer,Rajasthan Royals,58,58.79,64.28,52.8
+1529307,2026-05-19,JP Inglis,Lucknow Super Giants,124,68.18,63.6,92.2
+1529307,2026-05-19,LG Pretorius,Rajasthan Royals,11,35.61,2.0,2.0
+1529307,2026-05-19,MD Shanaka,Rajasthan Royals,5,36.66,28.33,29.0
+1529307,2026-05-19,MP Yadav,Lucknow Super Giants,8,52.43,49.67,27.8
+1529307,2026-05-19,MR Marsh,Lucknow Super Giants,190,63.42,74.69,110.2
+1529307,2026-05-19,Mohsin Khan,Lucknow Super Giants,43,48.08,57.79,89.4
+1529307,2026-05-19,N Pooran,Lucknow Super Giants,34,53.91,55.05,63.8
+1529307,2026-05-19,Prince Yadav,Lucknow Super Giants,11,49.11,51.17,34.8
+1529307,2026-05-19,RR Pant,Lucknow Super Giants,75,53.17,62.01,46.4
+1529307,2026-05-19,SB Dubey,Rajasthan Royals,4,33.74,27.28,32.4
+1529307,2026-05-19,Sandeep Sharma,Rajasthan Royals,1,48.58,51.12,43.4
+1529307,2026-05-19,Shahbaz Ahmed,Lucknow Super Giants,4,50.01,39.05,57.0
+1529307,2026-05-19,V Suryavanshi,Rajasthan Royals,203,67.73,85.47,102.0
+1529307,2026-05-19,YBK Jaiswal,Rajasthan Royals,107,56.29,68.14,38.4
+1529307,2026-05-19,Yash Raj Punja,Rajasthan Royals,79,49.29,42.75,42.75
+1529308,2026-05-20,A Raghuvanshi,Kolkata Knight Riders,12,58.67,53.79,90.8
+1529308,2026-05-20,AM Ghazanfar,Mumbai Indians,52,51.69,56.0,54.0
+1529308,2026-05-20,AM Rahane,Kolkata Knight Riders,41,49.2,49.89,45.8
+1529308,2026-05-20,AS Roy,Kolkata Knight Riders,27,42.18,36.26,40.6
+1529308,2026-05-20,C Bosch,Mumbai Indians,177,61.55,73.14,78.4
+1529308,2026-05-20,C Green,Kolkata Knight Riders,85,68.13,72.15,90.6
+1529308,2026-05-20,CV Varun,Kolkata Knight Riders,20,53.78,55.24,65.4
+1529308,2026-05-20,DL Chahar,Mumbai Indians,69,48.2,46.88,37.6
+1529308,2026-05-20,FH Allen,Kolkata Knight Riders,20,59.14,77.22,101.8
+1529308,2026-05-20,HH Pandya,Mumbai Indians,57,57.5,59.78,43.6
+1529308,2026-05-20,JJ Bumrah,Mumbai Indians,55,48.78,57.06,17.4
+1529308,2026-05-20,Kartik Tyagi,Kolkata Knight Riders,74,51.99,43.16,63.8
+1529308,2026-05-20,MK Pandey,Kolkata Knight Riders,87,34.42,44.71,21.4
+1529308,2026-05-20,Naman Dhir,Mumbai Indians,2,49.23,47.23,64.0
+1529308,2026-05-20,R Powell,Kolkata Knight Riders,78,33.74,34.49,16.4
+1529308,2026-05-20,RD Rickelton,Mumbai Indians,30,64.29,80.75,130.6
+1529308,2026-05-20,RG Sharma,Mumbai Indians,31,60.28,55.78,63.4
+1529308,2026-05-20,RK Singh,Kolkata Knight Riders,27,45.57,44.61,67.2
+1529308,2026-05-20,Raghu Sharma,Mumbai Indians,1,42.39,17.75,17.75
+1529308,2026-05-20,SA Yadav,Mumbai Indians,33,50.24,53.85,33.6
+1529308,2026-05-20,SP Narine,Kolkata Knight Riders,64,59.6,69.88,64.0
+1529308,2026-05-20,SR Dubey,Kolkata Knight Riders,86,47.82,26.0,26.0
+1529308,2026-05-20,Tilak Varma,Mumbai Indians,28,61.13,59.32,64.2
+1529308,2026-05-20,WG Jacks,Mumbai Indians,31,60.31,60.0,50.4
+1529309,2026-05-21,A Kamboj,Chennai Super Kings,68,52.5,58.04,48.6
+1529309,2026-05-21,Arshad Khan,Gujarat Titans,4,42.67,42.04,30.8
+1529309,2026-05-21,B Sai Sudharsan,Gujarat Titans,156,68.58,84.66,90.8
+1529309,2026-05-21,D Brevis,Chennai Super Kings,12,52.08,55.42,41.4
+1529309,2026-05-21,Gurjapneet Singh,Chennai Super Kings,11,43.71,32.14,32.4
+1529309,2026-05-21,JC Buttler,Gujarat Titans,135,64.28,72.06,76.0
+1529309,2026-05-21,JO Holder,Gujarat Titans,16,67.38,64.81,110.2
+1529309,2026-05-21,K Rabada,Gujarat Titans,116,58.95,66.59,68.4
+1529309,2026-05-21,Kartik Sharma,Chennai Super Kings,35,54.82,54.0,85.2
+1529309,2026-05-21,M Prasidh Krishna,Gujarat Titans,21,52.59,53.0,60.0
+1529309,2026-05-21,MW Short,Chennai Super Kings,60,48.47,43.62,35.2
+1529309,2026-05-21,Mohammed Siraj,Gujarat Titans,116,51.66,50.99,55.2
+1529309,2026-05-21,Mukesh Choudhary,Chennai Super Kings,45,48.09,48.65,42.0
+1529309,2026-05-21,N Sindhu,Gujarat Titans,4,34.66,27.0,27.0
+1529309,2026-05-21,Noor Ahmad,Chennai Super Kings,3,50.64,54.38,49.2
+1529309,2026-05-21,R Tewatia,Gujarat Titans,2,33.46,35.22,21.8
+1529309,2026-05-21,RD Gaikwad,Chennai Super Kings,48,59.36,66.65,53.8
+1529309,2026-05-21,Rashid Khan,Gujarat Titans,104,55.78,65.15,76.8
+1529309,2026-05-21,S Dube,Chennai Super Kings,110,49.72,49.45,40.8
+1529309,2026-05-21,SH Johnson,Chennai Super Kings,36,43.71,31.36,27.6
+1529309,2026-05-21,SV Samson,Chennai Super Kings,2,65.95,58.54,77.8
+1529309,2026-05-21,Shubman Gill,Gujarat Titans,148,70.27,66.34,95.2
+1529309,2026-05-21,Urvil Patel,Chennai Super Kings,10,58.91,54.56,61.8
+1529309,2026-05-21,Washington Sundar,Gujarat Titans,17,48.6,45.46,63.4
+1529310,2026-05-22,Abhishek Sharma,Sunrisers Hyderabad,136,68.2,61.12,59.0
+1529310,2026-05-22,B Kumar,Royal Challengers Bengaluru,3,60.26,55.56,89.2
+1529310,2026-05-22,D Padikkal,Royal Challengers Bengaluru,49,54.83,53.54,72.8
+1529310,2026-05-22,E Malinga,Sunrisers Hyderabad,74,54.06,62.9,34.6
+1529310,2026-05-22,H Klaasen,Sunrisers Hyderabad,107,67.03,69.82,88.8
+1529310,2026-05-22,HV Patel,Sunrisers Hyderabad,7,46.08,56.57,8.8
+1529310,2026-05-22,Ishan Kishan,Sunrisers Hyderabad,151,67.09,57.56,76.4
+1529310,2026-05-22,JM Sharma,Royal Challengers Bengaluru,4,34.42,42.37,20.4
+1529310,2026-05-22,JR Hazlewood,Royal Challengers Bengaluru,3,53.87,60.86,39.2
+1529310,2026-05-22,KH Pandya,Royal Challengers Bengaluru,102,60.37,55.21,54.8
+1529310,2026-05-22,Nithish Kumar Reddy,Sunrisers Hyderabad,66,51.51,50.95,65.0
+1529310,2026-05-22,PJ Cummins,Sunrisers Hyderabad,5,60.57,65.74,70.6
+1529310,2026-05-22,R Shepherd,Royal Challengers Bengaluru,0,44.28,42.57,50.6
+1529310,2026-05-22,R Smaran,Sunrisers Hyderabad,20,34.38,13.0,13.0
+1529310,2026-05-22,RM Patidar,Royal Challengers Bengaluru,100,60.86,56.33,45.8
+1529310,2026-05-22,Rasikh Salam,Royal Challengers Bengaluru,72,49.04,45.5,55.0
+1529310,2026-05-22,S Arora,Sunrisers Hyderabad,4,34.21,24.75,26.4
+1529310,2026-05-22,Sakib Hussain,Sunrisers Hyderabad,43,52.18,63.89,56.0
+1529310,2026-05-22,Shivang Kumar,Sunrisers Hyderabad,1,42.13,34.64,25.8
+1529310,2026-05-22,Suyash Sharma,Royal Challengers Bengaluru,36,41.67,34.34,30.6
+1529310,2026-05-22,TH David,Royal Challengers Bengaluru,29,42.88,41.51,37.0
+1529310,2026-05-22,TM Head,Sunrisers Hyderabad,90,55.33,63.18,78.6
+1529310,2026-05-22,V Kohli,Royal Challengers Bengaluru,29,70.61,65.24,81.0
+1529310,2026-05-22,VR Iyer,Royal Challengers Bengaluru,106,51.12,52.17,46.8
+1529311,2026-05-23,A Badoni,Lucknow Super Giants,95,45.55,38.55,41.8
+1529311,2026-05-23,AA Kulkarni,Lucknow Super Giants,2,35.61,16.0,16.0
+1529311,2026-05-23,Abdul Samad,Lucknow Super Giants,81,33.46,29.57,13.4
+1529311,2026-05-23,Arjun Tendulkar,Lucknow Super Giants,61,43.19,34.4,34.4
+1529311,2026-05-23,Arshdeep Singh,Punjab Kings,3,50.28,50.7,51.0
+1529311,2026-05-23,Azmatullah Omarzai,Punjab Kings,41,50.43,47.26,68.4
+1529311,2026-05-23,C Connolly,Punjab Kings,44,61.21,77.31,85.8
+1529311,2026-05-23,DS Rathi,Lucknow Super Giants,-1,47.8,40.09,26.6
+1529311,2026-05-23,JP Inglis,Lucknow Super Giants,136,67.53,67.38,97.0
+1529311,2026-05-23,M Jansen,Punjab Kings,91,50.21,50.19,36.6
+1529311,2026-05-23,MD Choudhary,Lucknow Super Giants,5,44.15,40.78,36.2
+1529311,2026-05-23,MP Stoinis,Punjab Kings,4,53.87,52.54,81.0
+1529311,2026-05-23,Mohammed Shami,Lucknow Super Giants,78,51.95,52.47,34.0
+1529311,2026-05-23,Mohsin Khan,Lucknow Super Giants,3,53.54,57.3,83.4
+1529311,2026-05-23,N Pooran,Lucknow Super Giants,6,53.21,54.84,66.8
+1529311,2026-05-23,P Simran Singh,Punjab Kings,147,58.58,58.55,41.0
+1529311,2026-05-23,Prince Yadav,Lucknow Super Giants,6,48.83,49.05,33.8
+1529311,2026-05-23,Priyansh Arya,Punjab Kings,2,59.22,66.97,37.4
+1529311,2026-05-23,RR Pant,Lucknow Super Giants,46,51.37,62.11,43.8
+1529311,2026-05-23,SS Iyer,Punjab Kings,209,56.51,57.0,40.4
+1529311,2026-05-23,Shashank Singh,Punjab Kings,39,44.48,40.04,35.4
+1529311,2026-05-23,Suryansh Shedge,Punjab Kings,17,45.11,32.64,61.2
+1529311,2026-05-23,Vijaykumar Vyshak,Punjab Kings,9,47.3,43.16,34.6
+1529311,2026-05-23,YS Chahal,Punjab Kings,73,47.12,53.78,27.2
+1529312,2026-05-24,AM Ghazanfar,Mumbai Indians,34,52.58,55.6,48.2
+1529312,2026-05-24,Brijesh Sharma,Rajasthan Royals,91,48.74,46.8,32.0
+1529312,2026-05-24,C Bosch,Mumbai Indians,72,64.92,86.12,103.6
+1529312,2026-05-24,D Ferreira,Rajasthan Royals,42,50.84,45.07,61.2
+1529312,2026-05-24,DL Chahar,Mumbai Indians,86,48.2,47.1,48.4
+1529312,2026-05-24,Dhruv Jurel,Rajasthan Royals,88,56.02,47.11,76.4
+1529312,2026-05-24,HH Pandya,Mumbai Indians,72,61.17,59.76,50.8
+1529312,2026-05-24,JC Archer,Rajasthan Royals,189,57.85,64.18,47.0
+1529312,2026-05-24,MD Shanaka,Rajasthan Royals,62,34.21,25.0,29.6
+1529312,2026-05-24,N Burger,Rajasthan Royals,102,47.49,47.07,33.8
+1529312,2026-05-24,Naman Dhir,Mumbai Indians,30,47.73,45.97,56.8
+1529312,2026-05-24,R Parag,Rajasthan Royals,32,57.76,46.78,84.2
+1529312,2026-05-24,RA Jadeja,Rajasthan Royals,39,62.41,57.65,62.2
+1529312,2026-05-24,RD Rickelton,Mumbai Indians,26,70.98,78.72,89.2
+1529312,2026-05-24,RG Sharma,Mumbai Indians,2,60.23,55.69,67.8
+1529312,2026-05-24,Raghu Sharma,Mumbai Indians,9,42.39,14.4,14.4
+1529312,2026-05-24,SA Yadav,Mumbai Indians,110,50.03,53.74,27.4
+1529312,2026-05-24,SB Dubey,Rajasthan Royals,9,33.74,26.05,25.0
+1529312,2026-05-24,SN Thakur,Mumbai Indians,89,45.68,50.14,46.2
+1529312,2026-05-24,Tilak Varma,Mumbai Indians,23,56.07,58.85,66.4
+1529312,2026-05-24,V Suryavanshi,Rajasthan Royals,16,66.32,91.35,98.4
+1529312,2026-05-24,WG Jacks,Mumbai Indians,110,52.89,58.93,35.2
+1529312,2026-05-24,YBK Jaiswal,Rajasthan Royals,61,60.98,68.63,55.4
+1529312,2026-05-24,Yash Raj Punja,Rajasthan Royals,69,50.34,50.0,50.0
+1529313,2026-05-24,AM Rahane,Kolkata Knight Riders,127,49.2,49.85,50.4
+1529313,2026-05-24,AR Patel,Delhi Capitals,137,62.01,61.34,75.4
+1529313,2026-05-24,AS Roy,Kolkata Knight Riders,46,42.18,35.88,37.4
+1529313,2026-05-24,Abishek Porel,Delhi Capitals,42,47.68,45.46,49.2
+1529313,2026-05-24,Ashutosh Sharma,Delhi Capitals,40,46.17,38.84,54.0
+1529313,2026-05-24,Auqib Nabi,Delhi Capitals,6,43.01,15.5,15.5
+1529313,2026-05-24,C Green,Kolkata Knight Riders,7,69.03,72.45,87.2
+1529313,2026-05-24,CV Varun,Kolkata Knight Riders,51,51.86,54.86,44.4
+1529313,2026-05-24,DA Miller,Delhi Capitals,72,46.49,45.91,36.8
+1529313,2026-05-24,FH Allen,Kolkata Knight Riders,54,55.84,71.5,104.8
+1529313,2026-05-24,KL Rahul,Delhi Capitals,122,66.7,72.36,69.4
+1529313,2026-05-24,Kartik Tyagi,Kolkata Knight Riders,1,51.21,44.09,70.0
+1529313,2026-05-24,Kuldeep Yadav,Delhi Capitals,107,42.1,46.88,20.4
+1529313,2026-05-24,L Ngidi,Delhi Capitals,116,50.23,61.78,32.4
+1529313,2026-05-24,M Tiwari,Delhi Capitals,5,45.74,53.0,53.0
+1529313,2026-05-24,MA Starc,Delhi Capitals,89,51.88,64.26,73.6
+1529313,2026-05-24,MK Pandey,Kolkata Knight Riders,57,43.08,44.94,23.8
+1529313,2026-05-24,R Powell,Kolkata Knight Riders,65,36.66,35.63,23.8
+1529313,2026-05-24,RK Singh,Kolkata Knight Riders,10,44.48,44.37,33.2
+1529313,2026-05-24,SP Narine,Kolkata Knight Riders,42,56.03,69.86,65.4
+1529313,2026-05-24,SR Dubey,Kolkata Knight Riders,87,47.47,46.0,46.0
+1529313,2026-05-24,SU Parakh,Delhi Capitals,48,35.61,18.0,18.0
+1529313,2026-05-24,T Dahiya,Kolkata Knight Riders,13,36.34,23.0,23.0
+1529313,2026-05-24,T Stubbs,Delhi Capitals,12,47.65,48.3,29.6
+1535462,2026-05-26,B Kumar,Royal Challengers Bengaluru,88,61.58,55.3,61.4
+1535462,2026-05-26,B Sai Sudharsan,Gujarat Titans,38,64.12,85.98,116.0
+1535462,2026-05-26,D Padikkal,Royal Challengers Bengaluru,62,61.01,53.49,64.2
+1535462,2026-05-26,JA Duffy,Royal Challengers Bengaluru,110,52.89,58.75,58.75
+1535462,2026-05-26,JC Buttler,Gujarat Titans,79,61.61,72.53,83.2
+1535462,2026-05-26,JM Sharma,Royal Challengers Bengaluru,37,34.22,41.81,18.6
+1535462,2026-05-26,JO Holder,Gujarat Titans,75,58.13,63.91,89.8
+1535462,2026-05-26,JR Hazlewood,Royal Challengers Bengaluru,71,54.21,59.7,37.6
+1535462,2026-05-26,K Khejroliya,Gujarat Titans,1,42.73,33.0,32.8
+1535462,2026-05-26,K Rabada,Gujarat Titans,83,59.62,67.09,83.2
+1535462,2026-05-26,KH Pandya,Royal Challengers Bengaluru,165,55.95,55.51,72.8
+1535462,2026-05-26,M Prasidh Krishna,Gujarat Titans,50,49.69,52.57,34.8
+1535462,2026-05-26,Mohammed Siraj,Gujarat Titans,5,50.78,51.52,69.2
+1535462,2026-05-26,N Sindhu,Gujarat Titans,13,34.66,22.4,22.4
+1535462,2026-05-26,R Shepherd,Royal Challengers Bengaluru,6,43.22,41.19,49.6
+1535462,2026-05-26,R Tewatia,Gujarat Titans,140,33.46,34.94,11.2
+1535462,2026-05-26,RM Patidar,Royal Challengers Bengaluru,197,57.93,57.13,65.0
+1535462,2026-05-26,Rashid Khan,Gujarat Titans,22,54.04,65.41,73.6
+1535462,2026-05-26,Rasikh Salam,Royal Challengers Bengaluru,94,53.04,46.65,62.4
+1535462,2026-05-26,Shubman Gill,Gujarat Titans,14,65.77,66.96,105.4
+1535462,2026-05-26,TH David,Royal Challengers Bengaluru,16,42.88,41.31,39.0
+1535462,2026-05-26,V Kohli,Royal Challengers Bengaluru,91,68.78,65.11,71.6
+1535462,2026-05-26,VR Iyer,Royal Challengers Bengaluru,41,57.89,52.98,67.2
+1535462,2026-05-26,Washington Sundar,Gujarat Titans,16,46.33,45.1,62.4
+1535463,2026-05-27,Abhishek Sharma,Sunrisers Hyderabad,30,68.5,61.95,66.0
+1535463,2026-05-27,Brijesh Sharma,Rajasthan Royals,7,50.74,50.82,48.4
+1535463,2026-05-27,D Ferreira,Rajasthan Royals,28,47.9,44.88,45.6
+1535463,2026-05-27,Dhruv Jurel,Rajasthan Royals,114,58.71,47.85,87.2
+1535463,2026-05-27,E Malinga,Sunrisers Hyderabad,52,54.33,63.43,41.4
+1535463,2026-05-27,H Klaasen,Sunrisers Hyderabad,50,64.92,70.41,80.0
+1535463,2026-05-27,Ishan Kishan,Sunrisers Hyderabad,89,68.58,58.26,104.6
+1535463,2026-05-27,JC Archer,Rajasthan Royals,144,62.34,66.08,76.4
+1535463,2026-05-27,MD Shanaka,Rajasthan Royals,21,36.66,29.62,34.2
+1535463,2026-05-27,N Burger,Rajasthan Royals,83,48.37,50.5,47.0
+1535463,2026-05-27,Nithish Kumar Reddy,Sunrisers Hyderabad,123,55.93,51.32,55.0
+1535463,2026-05-27,PJ Cummins,Sunrisers Hyderabad,2,58.11,64.97,69.8
+1535463,2026-05-27,PP Hinge,Sunrisers Hyderabad,101,52.33,71.67,53.6
+1535463,2026-05-27,R Parag,Rajasthan Royals,60,56.58,46.62,79.8
+1535463,2026-05-27,R Smaran,Sunrisers Hyderabad,13,34.38,14.4,14.4
+1535463,2026-05-27,RA Jadeja,Rajasthan Royals,87,60.89,57.58,48.8
+1535463,2026-05-27,SS Mishra,Rajasthan Royals,70,51.99,11.0,11.0
+1535463,2026-05-27,Sakib Hussain,Sunrisers Hyderabad,14,52.2,61.8,58.2
+1535463,2026-05-27,Shivang Kumar,Sunrisers Hyderabad,86,42.18,31.83,25.8
+1535463,2026-05-27,TM Head,Sunrisers Hyderabad,35,58.61,63.69,64.2
+1535463,2026-05-27,V Suryavanshi,Rajasthan Royals,219,68.02,87.76,81.8
+1535463,2026-05-27,YBK Jaiswal,Rajasthan Royals,53,60.03,68.54,47.0
+1535463,2026-05-27,Yash Raj Punja,Rajasthan Royals,48,53.75,53.17,53.0
+1535464,2026-05-29,B Sai Sudharsan,Gujarat Titans,114,67.94,85.11,104.2
+1535464,2026-05-29,Brijesh Sharma,Rajasthan Royals,36,48.74,47.17,49.2
+1535464,2026-05-29,D Ferreira,Rajasthan Royals,92,44.28,43.88,28.6
+1535464,2026-05-29,Dhruv Jurel,Rajasthan Royals,15,61.14,49.04,93.6
+1535464,2026-05-29,JC Archer,Rajasthan Royals,57,69.5,67.24,97.2
+1535464,2026-05-29,JC Buttler,Gujarat Titans,29,65.25,72.57,83.4
+1535464,2026-05-29,JO Holder,Gujarat Titans,80,59.89,64.11,71.8
+1535464,2026-05-29,K Rabada,Gujarat Titans,82,59.63,67.25,80.6
+1535464,2026-05-29,M Prasidh Krishna,Gujarat Titans,56,49.67,52.54,35.2
+1535464,2026-05-29,MD Shanaka,Rajasthan Royals,7,36.66,28.67,37.6
+1535464,2026-05-29,Mohammed Siraj,Gujarat Titans,42,49.25,51.15,54.8
+1535464,2026-05-29,N Burger,Rajasthan Royals,41,50.92,52.41,47.4
+1535464,2026-05-29,N Sindhu,Gujarat Titans,4,33.93,20.83,18.0
+1535464,2026-05-29,R Parag,Rajasthan Royals,25,56.58,46.76,89.6
+1535464,2026-05-29,R Sai Kishore,Gujarat Titans,4,47.9,51.33,36.0
+1535464,2026-05-29,R Tewatia,Gujarat Titans,35,36.66,35.8,38.0
+1535464,2026-05-29,RA Jadeja,Rajasthan Royals,73,61.8,57.69,63.4
+1535464,2026-05-29,Rashid Khan,Gujarat Titans,-1,55.05,65.13,69.8
+1535464,2026-05-29,Shubman Gill,Gujarat Titans,216,66.1,66.56,104.0
+1535464,2026-05-29,TU Deshpande,Rajasthan Royals,4,48.67,46.29,36.6
+1535464,2026-05-29,V Suryavanshi,Rajasthan Royals,192,69.18,93.73,123.2
+1535464,2026-05-29,Washington Sundar,Gujarat Titans,30,47.16,44.74,48.0
+1535464,2026-05-29,YBK Jaiswal,Rajasthan Royals,5,60.59,68.35,54.4
+1535464,2026-05-29,Yash Raj Punja,Rajasthan Royals,0,53.15,52.43,49.0
+1535465,2026-05-31,Arshad Khan,Gujarat Titans,78,37.15,40.52,9.4
+1535465,2026-05-31,B Kumar,Royal Challengers Bengaluru,75,61.73,55.46,76.6
+1535465,2026-05-31,B Sai Sudharsan,Gujarat Titans,24,70.4,85.62,105.6
+1535465,2026-05-31,D Padikkal,Royal Challengers Bengaluru,13,55.8,53.58,64.2
+1535465,2026-05-31,JA Duffy,Royal Challengers Bengaluru,10,55.05,69.0,69.0
+1535465,2026-05-31,JC Buttler,Gujarat Titans,35,63.45,72.26,81.8
+1535465,2026-05-31,JM Sharma,Royal Challengers Bengaluru,39,34.22,41.74,25.0
+1535465,2026-05-31,JO Holder,Gujarat Titans,20,57.6,64.39,61.6
+1535465,2026-05-31,JR Hazlewood,Royal Challengers Bengaluru,79,54.65,59.92,44.4
+1535465,2026-05-31,K Rabada,Gujarat Titans,54,59.48,67.4,82.8
+1535465,2026-05-31,KH Pandya,Royal Challengers Bengaluru,46,68.51,56.21,83.4
+1535465,2026-05-31,M Prasidh Krishna,Gujarat Titans,7,50.6,52.58,40.0
+1535465,2026-05-31,Mohammed Siraj,Gujarat Titans,44,49.74,51.07,56.0
+1535465,2026-05-31,N Sindhu,Gujarat Titans,36,33.93,18.43,16.4
+1535465,2026-05-31,R Shepherd,Royal Challengers Bengaluru,12,42.88,40.09,28.6
+1535465,2026-05-31,R Tewatia,Gujarat Titans,15,36.66,35.8,39.0
+1535465,2026-05-31,RM Patidar,Royal Challengers Bengaluru,45,59.43,59.62,97.0
+1535465,2026-05-31,Rashid Khan,Gujarat Titans,96,50.5,64.69,34.4
+1535465,2026-05-31,Rasikh Salam,Royal Challengers Bengaluru,116,51.79,48.62,74.6
+1535465,2026-05-31,Shubman Gill,Gujarat Titans,22,71.02,67.68,113.6
+1535465,2026-05-31,TH David,Royal Challengers Bengaluru,48,42.88,40.92,24.6
+1535465,2026-05-31,V Kohli,Royal Challengers Bengaluru,151,67.84,65.2,89.4
+1535465,2026-05-31,VR Iyer,Royal Challengers Bengaluru,74,55.08,52.81,63.6
+1535465,2026-05-31,Washington Sundar,Gujarat Titans,84,43.77,44.56,35.0

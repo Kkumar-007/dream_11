@@ -1,0 +1,4 @@
+predictor,key,mae,rmse,mean_match_spearman
+Gradient-boosted model,model,35.464,45.21,0.223
+Career average so far,career_mean,36.167,45.915,0.205
+Average of last 5 matches,last5_mean,38.41,49.135,0.149
