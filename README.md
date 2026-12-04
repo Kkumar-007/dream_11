@@ -1,6 +1,6 @@
 # IPL Fantasy Cricket Analytics
 
-[![tests](https://github.com/Kkumar-007/dream_11/actions/workflows/tests.yml/badge.svg)](https://github.com/Kkumar-007/dream_11/actions/workflows/tests.yml)
+[![tests](https://github.com/Kkumar-007/ipl-fantasy-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/Kkumar-007/ipl-fantasy-analytics/actions/workflows/tests.yml)
 [![Open the dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ipl-fantasy-analytics.streamlit.app)
 
 **Live dashboard: [ipl-fantasy-analytics.streamlit.app](https://ipl-fantasy-analytics.streamlit.app)**. Model results, a career leaderboard, a player explorer and team records, all from the full 2008–2026 run.
@@ -23,8 +23,8 @@ Cricsheet JSON ──► per-player, per-match stats ──► fantasy points �
 ## Quick start
 
 ```bash
-git clone https://github.com/Kkumar-007/dream_11.git
-cd dream_11
+git clone https://github.com/Kkumar-007/ipl-fantasy-analytics.git
+cd ipl-fantasy-analytics
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```

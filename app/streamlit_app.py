@@ -14,7 +14,7 @@ import pandas as pd
 import streamlit as st
 
 DATA = Path(__file__).parent / "data"
-REPO = "https://github.com/Kkumar-007/dream_11"
+REPO = "https://github.com/Kkumar-007/ipl-fantasy-analytics"
 BLUE, ORANGE = "#3b6ea5", "#d9822b"
 MUTED, GRID, REF = "#6b6b66", "#ecebe6", "#a8a69f"
 
